@@ -6,5 +6,6 @@ Référence : `regles/bible/reference_leo_sam.png` (aussi dans le dossier partag
   (ex. bonnet_noel, réservé aux histoires de Noël). Rien d'autre ne change d'une vidéo à l'autre.
 - Style : univers cubique inspiré de Roblox (jamais de nom, logo ou élément officiel), rendu cinématographique, lumières chaudes,
   belles ombres, décors riches et vivants, expressions très lisibles (joie/rire = grand sourire ouvert).
+- On reprend le STYLE graphique de la référence, pas son thème : aucun élément de Noël (bonnet, neige, sapin) hors histoires de Noël.
 - Libre : décors, expressions, poses, situations, ambiances, saisons, accessoires secondaires quand le scénario le demande.
 - Images générées ailleurs (ChatGPT, miniatures) : toujours joindre l'image de référence et recopier ces lignes dans le prompt.
