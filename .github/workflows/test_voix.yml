@@ -15,4 +15,4 @@ jobs:
         with: {name: test_voix, path: rendus/test_voix, retention-days: 7}
       - run: |
           git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
-          git checkout -q -B apercus && git add -f rendus/test_voix && git commit -qm "aperçu voix" && git push -qf origin apercus
+          git checkout -q -B apercus && git add -f rendus/test_voix rendus/cache_voix && git commit -qm "aperçu voix" && git push -qf origin apercus
