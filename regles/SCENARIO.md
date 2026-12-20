@@ -32,3 +32,10 @@ Les fichiers `scenarios/test_*.json` ne lancent rien.
 ## Personnages (décision du 20/12)
 Héros principaux : Léo (gris, prudent, malchanceux) et Sam (orange, fonceur, souriant), présents dans chaque histoire,
 contraste visible dès la 1re image. Secondaires récurrents : Nox, Lila, Bobby, Mme Grimm. Thèmes : issus de la veille tendances.
+
+## Règles éditoriales (Matheo, 20/12)
+- Chaque histoire est différente. Varier les décors : jamais le même décor deux histoires de suite, l'école au plus 1 histoire sur 4.
+  Univers : ville, maison, mystère, aventure, rivalité, humour, et de nouveaux décors au besoin.
+- Chaque histoire se fait en 2 parties, donc 2 vidéos : `ID_p1.json` et `ID_p2.json`, avec le champ "partie": 1 ou 2.
+  La partie 1 finit sur un suspense (texte écran « PARTIE 2 SUR LE COMPTE »). La partie 2 commence par un rappel de 3 s.
+  Les 2 parties sont publiées à quelques heures d'écart, le même jour.

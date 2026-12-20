@@ -1,5 +1,6 @@
 name: Tester les voix
 on: workflow_dispatch
+permissions: {contents: write}
 jobs:
   voix:
     runs-on: ubuntu-latest
@@ -12,3 +13,6 @@ jobs:
           python3 -c "import json;d=json.load(open('rendus/test_voix/timing.json'));print(d['mode'],d.get('credits_utilises'),d.get('erreurs'))"
       - uses: actions/upload-artifact@v4
         with: {name: test_voix, path: rendus/test_voix, retention-days: 7}
+      - run: |
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
+          git checkout -q -B apercus && git add -f rendus/test_voix && git commit -qm "aperçu voix" && git push -qf origin apercus
