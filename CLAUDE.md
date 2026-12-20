@@ -19,12 +19,12 @@ Priorité : système performant, fiable, automatisé, consommation minimale, min
 - Dossier partagé : `1_EN_COURS/` (vidéos, visuels, planches, voix, bible graphique) ; `2_ARCHIVES/` (ancien concept, audit, produits : rien supprimé).
 - Audit du 20/12 : `2_ARCHIVES/audit/2026-12-20/AUDIT.md` (dossier partagé).
 
-## Nouveau concept validé (20/12)
-Histoires immersives en animation 3D cubique inspirée de Roblox (sans nom, logo ni personnage officiel). Personnages récurrents, univers variés (ville, école, maison, mystère, aventure, rivalité, humour), 9:16, ~30 s, accroche forte, rebondissement, fin marquante. ~1 vidéo/jour TikTok + YouTube Shorts.
-Architecture validée : doc « Architecture technique : chaîne d'histoires 3D cubiques » (https://claude.ai/artifact/3hHPYaXPMvoomQZuS6VAGH).
+## Concept (refonte du 20/12, remplace Léo & Sam et l'univers cubique)
+Compte généraliste de courts-métrages animés 3D cinématographiques, histoires originales et variées, ≥ 60 s (75 à 100 s visé), 1 à 3 parties. Règles complètes : `regles/REGLES_PRODUCTION.md` (prioritaire). Audit outils/coûts : doc « Histoires animées : audit et recommandations » (https://claude.ai/artifact/VATNZoReRynfW2gdickRmo). Références : `1_EN_COURS/references_direction_artistique/` (dossier partagé).
+Pipeline visé : images IA (Seedream / Nano Banana) → image-to-video (API à l'usage) → voix ElevenLabs → montage ffmpeg (GitHub Actions).
 
 ## Décisions
-- Compte : « Histoires animées », TikTok @histoires.animees.tv (ancien compte principal supprimé, 20/12). Héros : Léo (sweat rouge) et Sam (sweat noir), couronne blanche : bible graphique `regles/BIBLE_GRAPHIQUE.md`, prioritaire. Histoires toujours différentes, en 2 parties (2 vidéos).
+- Compte : « Histoires animées », TikTok @histoires.animees.tv (ancien compte principal supprimé, 20/12). Léo & Sam et `regles/BIBLE_GRAPHIQUE.md` abandonnés (20/12).
 - Pas de Modal ni de Cloudflare. Aucun service qui exige une micro-entreprise ou un statut pro.
 - Rendu : GitHub Actions (CPU, gratuit), PC de Matheo (GTX 1660, EEVEE) en secours. Code : `studio/` puis dépôt GitHub public `studio-cubik` (public depuis le 20/12 : minutes illimitées ; aucun secret dans le code).
 - ElevenLabs Starter : accès API confirmé le 20/12 (30k crédits/mois, renouvellement le 13 de chaque mois). Voix officielle : `studio/regles/VOIX.md`.
