@@ -1,0 +1,15 @@
+name: Lister les voix ElevenLabs
+on: workflow_dispatch
+permissions: {contents: write}
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          curl -sf -H "xi-api-key: $K" "https://api.elevenlabs.io/v2/voices?page_size=100" | jq '[.voices[] | {id:.voice_id, nom:.name, cat:.category, labels:.labels}]' > etat/voix_disponibles.json
+          curl -sf -H "xi-api-key: $K" https://api.elevenlabs.io/v1/models | jq '[.[] | {id:.model_id, nom:.name}]' > etat/modeles.json
+          curl -sf -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription | jq '{tier, character_count, character_limit, next_character_count_reset_unix}' > etat/credits.json
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
+          git add etat && git commit -qm "voix disponibles" && git push -q
