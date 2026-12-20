@@ -1,4 +1,4 @@
-import math
+import math, shutil
 """Scénario JSON -> images PNG 9:16 (Blender/Cycles, sans écran).
 
 python -m cubik.rendu scenarios/ID.json rendus/ID/images [--timing rendus/ID/timing.json] [--debut N --fin N] [--apercu]
@@ -156,13 +156,18 @@ def main():
     os.makedirs(a.sortie, exist_ok=True)
     n = int(math.ceil(tim["total"] * FPS))
     frames = [int((p["debut"] + p["fin"]) / 2 * FPS) for p in tim["plans"]] if a.apercu else range(max(0, a.debut), min(n, a.fin))
+    pas = 1 if a.apercu else int(os.environ.get("PAS", 1))  # PAS=2 : animation à 12 i/s (style « on twos »), 2x moins de calcul
     t0 = time.time()
     for f in frames:
         out = os.path.join(a.sortie, f"f{f:05d}.png")
-        if os.path.exists(out) and not a.apercu:
-            continue  # reprise possible après une coupure
-        poser(scn, tim, et, persos, cam, f)
-        sc.render.filepath = out; bpy.ops.render.render(write_still=True)
+        if f % pas:
+            continue
+        if not (os.path.exists(out) and not a.apercu):  # reprise possible après une coupure
+            poser(scn, tim, et, persos, cam, f)
+            sc.render.filepath = out; bpy.ops.render.render(write_still=True)
+        for k in range(1, pas):  # images intermédiaires = copie de l'image calculée
+            if f + k < n and not os.path.exists(os.path.join(a.sortie, f"f{f + k:05d}.png")):
+                shutil.copyfile(out, os.path.join(a.sortie, f"f{f + k:05d}.png"))
     print(json.dumps({"images": len(frames), "secondes": round(time.time() - t0, 1), "total_images": n}), flush=True)
 
 
