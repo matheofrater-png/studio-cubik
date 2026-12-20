@@ -9,3 +9,6 @@ Référence : `regles/bible/reference_leo_sam.png` (aussi dans le dossier partag
 - On reprend le STYLE graphique de la référence, pas son thème : aucun élément de Noël (bonnet, neige, sapin) hors histoires de Noël.
 - Libre : décors, expressions, poses, situations, ambiances, saisons, accessoires secondaires quand le scénario le demande.
 - Images générées ailleurs (ChatGPT, miniatures) : toujours joindre l'image de référence et recopier ces lignes dans le prompt.
+- Vérification graphique (Matheo, 20/12) : chaque image, miniature ou rendu à valider est montré à ChatGPT dans le Chrome de Matheo
+  (Claude in Chrome, onglet ChatGPT ouvert), avec l'image de référence, pour un avis sur la conformité à cette bible.
+  Si Chrome est injoignable (PC éteint), vérifier soi-même avec la référence et le signaler dans le compte rendu.
