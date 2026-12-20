@@ -27,3 +27,4 @@ Architecture validée : doc « Architecture technique : chaîne d'histoires 3D c
 - Rendu : GitHub Actions (CPU, gratuit), PC de Matheo (GTX 1660, EEVEE) en secours. Code : `studio/` puis dépôt GitHub privé `studio-cubik`.
 - ElevenLabs Starter : accès API confirmé le 20/12 (30k crédits/mois, renouvellement le 13 de chaque mois). Voix officielle : `studio/regles/VOIX.md`.
 - Publication : Metricool (brandId 8849658), toujours après le oui de Matheo.
+- Tableau de bord : Google Sheet « studio cubik » (id 1P3tay68OmRv35r4gA3hloMYSLYOQA2jSGqlouWBcRfs). Onglets Résumé, Vidéos (colonne E « Validé par Matheo » = seule autorisation de publier), Erreurs, Stats, Coûts. Paramètres régionaux fr : formules avec « ; ».
