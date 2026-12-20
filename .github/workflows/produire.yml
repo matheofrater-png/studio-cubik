@@ -60,3 +60,10 @@ jobs:
             '{id:$id, statut:(if $st=="success" then "a_valider" else "erreur" end), run:$run, minutes_rendu:($min|tonumber? // null), qc:$qc, date:(now|todate)}' > "etat/$ID.json"
           git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
           git add etat/ && git commit -qm "état : $ID" && git pull -q --rebase && git push -q || true
+      - name: Publier la vidéo sur la branche videos (lien de téléchargement direct)
+        if: success()
+        run: |
+          ID="${{ steps.p.outputs.id }}"
+          if git fetch -q origin videos; then git worktree add -q -B videos /tmp/v origin/videos; else git worktree add -q --orphan -b videos /tmp/v; fi
+          mkdir -p /tmp/v/$ID && cp rendus/$ID/$ID.mp4 rendus/$ID/frame0.jpg /tmp/v/$ID/ 2>/dev/null; cp rendus/$ID/qc.json /tmp/v/$ID/ || true
+          cd /tmp/v && git add -A && git commit -qm "vidéo : $ID" && git push -q origin videos
