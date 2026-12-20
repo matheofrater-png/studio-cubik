@@ -1,0 +1,16 @@
+{
+  "id": "test_technique",
+  "statut": "a_valider",
+  "run": "50617243862",
+  "minutes_rendu": 73,
+  "qc": {
+    "ok": true,
+    "duree": 20.2,
+    "volume_moyen_db": -45.1,
+    "luminosite_frame0": 107,
+    "problemes": [
+      "mode muet : pas de voix (clé ElevenLabs absente)"
+    ]
+  },
+  "date": "2026-12-20T12:23:17Z"
+}
