@@ -82,12 +82,28 @@ def ville():
     for k, x in enumerate(range(-42, 43, 12)):
         for s in (1, -1):
             h = R.choice([6, 8, 10, 12]); c = pal[(k + (s > 0) * 3) % 6]
-            box((x, s * 13, h / 2), (10, 10, h), mat("bat" + str(c), c, 0.85), 0.1)
+            yb = 13 if s > 0 else 22  # côté caméra repoussé pour les plans larges
+            box((x, s * yb, h / 2), (10, 10, h), mat("bat" + str(c), c, 0.85), 0.1)
             for f in range(int(h // 3)):
                 for i in (-3, 0, 3):
-                    box((x + i, s * 7.95, 1.8 + f * 3), (1.6, 0.1, 1.6), mat("vitre", (150, 200, 240), 0.1, metal=0.3), 0)
+                    box((x + i, s * (yb - 5.05), 1.8 + f * 3), (1.6, 0.1, 1.6), mat("vitre", (150, 200, 240), 0.1, metal=0.3), 0)
     for x in range(-40, 41, 10):
         _arbre(x + 5, 7.5, 0.8); _arbre(x, -7.5, 0.8)
+        for sy in (6.6, -6.6):  # lampadaires
+            box((x + 2.5, sy, 2.0), (0.12, 0.12, 4.0), mat("lampa", (60, 60, 70), 0.4, metal=0.6))
+            box((x + 2.5, sy - 0.3 * (1 if sy > 0 else -1), 4.0), (0.3, 0.7, 0.12), mat("lampb", (255, 240, 200), 0.3, 2.0), 0.02)
+    pal_v = [(220, 50, 50), (40, 110, 220), (250, 200, 40), (240, 240, 240), (40, 40, 45)]
+    for k, x in enumerate((-18, -9, 7, 16, 26)):  # voitures garées
+        y = 3.0 if k % 2 else -3.0; c = pal_v[k]
+        box((x, y, 0.55), (3.6, 1.7, 0.7), mat("voiture" + str(c), c, 0.3), 0.15)
+        box((x - 0.2, y, 1.15), (2.0, 1.5, 0.6), mat("voiture" + str(c), c, 0.3), 0.12)
+        box((x - 0.2, y, 1.15), (2.02, 1.4, 0.45), mat("vitrev", (40, 60, 80), 0.05, metal=0.4), 0.05)
+        for dx in (-1.1, 1.1):
+            for dy in (-0.86, 0.86): cyl((x + dx, y + dy, 0.35), 0.35, 0.2, mat("roue", (25, 25, 28), 0.6), rot=(math.pi / 2, 0, 0))
+    for x in (-6, 6):  # bancs
+        box((x, -6.4, 0.55), (2.0, 0.5, 0.1), mat("banc", (150, 100, 60), 0.6), 0.02); box((x, -6.62, 0.85), (2.0, 0.08, 0.5), mat("banc", (150, 100, 60), 0.6), 0.02)
+    for k in range(-3, 4):  # passage piéton
+        box((k * 0.9 + 10, 0, 0.035), (0.5, 7.5, 0.01), mat("ligne", (240, 240, 230), 0.6))
     return {"centre": (0, 0), "gauche": (-3, -1), "droite": (3, -1), "trottoir": (0, -5.5), "loin": (0, 4)}
 
 
@@ -145,11 +161,27 @@ def maison():
     box((5.5, 4.5, 1.2), (1.2, 1.2, 2.4), mat("frigo", (240, 240, 245), 0.3), 0.05)
     box((6.85, -1, 3.2), (0.1, 3, 2.2), mat("fenetremaison", (255, 220, 170), 0.1, 2.0), 0)
     bpy.ops.object.light_add(type='AREA', location=(0, 0, 5.6)); L = bpy.context.object.data; L.energy = 700; L.size = 6
+    for k in range(-5, 6):
+        box((k * 1.2, 0, 0.002), (0.02, 12, 0.004), mat("jointm", (140, 105, 80), 0.8))
+    for dx in (-1.6, 0.0, 1.6):  # coussins
+        box((dx, 3.9, 0.95), (1.2, 0.35, 0.6), mat("coussin" + str(dx), [(240, 200, 90), (230, 110, 100), (120, 190, 170)][int(dx / 1.6) + 1], 0.9), 0.1)
+    box((0, 1.8, 0.3), (2.2, 1.0, 0.06), mat("tablebasse", (150, 100, 60), 0.5), 0.02)
+    for dx in (-0.9, 0.9):
+        for dy in (1.4, 2.2): box((dx, dy, 0.15), (0.08, 0.08, 0.3), mat("tablebasse", (150, 100, 60), 0.5))
+    box((-0.3, 1.8, 0.37), (0.3, 0.15, 0.06), mat("telecommande", (30, 30, 35), 0.4), 0.01)
+    cyl((0.5, 1.8, 0.42), 0.09, 0.18, mat("tasse", (245, 245, 245), 0.3)); box((-4.5, -0.5, 0.35), (0.7, 3.4, 0.7), mat("meubletv", (150, 100, 60), 0.6), 0.03)
+    _etagere(-6.8, 3.5, True, 2.2, 4); _plante(-6.0, -4.5, 1.3); _plante(6.2, -4.8, 1.0)
+    for i, c in enumerate([(90, 140, 200), (230, 170, 80)]):
+        _affiche(-2 + i * 3.5, 5.83, 3.3, c, w=1.4, h=1.0)
+    _horloge(2.0, 5.83, 4.4)
+    box((5.5, 3.0, 0.5), (2.6, 0.9, 1.0), mat("cuisine", (240, 240, 235), 0.4), 0.03); box((5.5, 3.0, 1.03), (2.7, 1.0, 0.06), mat("plan", (60, 60, 70), 0.3), 0.01)
+    box((4, -5.82, 1.2), (1.2, 0.1, 2.4), mat("porte", (130, 85, 55), 0.6), 0.02); sphere((4.4, -5.75, 1.2), 0.06, mat("poignee", (220, 190, 90), 0.2, metal=0.9))
+    box((0, 0.6, 5.6), (0.6, 0.6, 0.15), mat("lampe", (255, 240, 210), 0.3, 4.0), 0.03)
     return {"centre": (0, 0), "canape": (0, 3.2), "tv": (-3.2, -0.5), "porte": (4, -4), "cuisine": (4.5, 3)}
 
 
 def mystere():
-    _monde((20, 25, 50), 0.25, 0.6, (1.1, 0.0, -0.8), (150, 170, 255))
+    _monde((25, 32, 65), 0.5, 1.3, (1.1, 0.0, -0.8), (150, 170, 255))
     box((0, 0, -0.05), (200, 200, 0.1), mat("solnuit", (35, 45, 40), 0.95))
     for k in range(40):
         x, y = R.uniform(-30, 30), R.uniform(4, 40)
@@ -162,8 +194,19 @@ def mystere():
     box((0, 22, 5), (12, 8, 10), m, 0.1); box((0, 22, 11), (8, 6, 2), m, 0.1)
     for x in (-3, 3):
         box((x, 17.95, 6), (1.4, 0.1, 2), mat("fenetrenuit", (255, 200, 90), 0.3, 6.0), 0)
+    for k in range(8):
+        x = R.choice([-1, 1]) * R.uniform(3.5, 7); y = R.uniform(2, 13)
+        box((x, y, 0.5), (0.6, 0.25, 1.0), mat("tombe", (120, 120, 130), 0.9), 0.08, rot=(0, R.uniform(-0.15, 0.15), 0))
+    for y in range(-4, 16, 2):  # clôture
+        for x in (-2.6, 2.6): box((x, y, 0.6), (0.12, 0.12, 1.2), mat("cloture", (40, 35, 40), 0.7))
+    for x in (-2.6, 2.6):
+        for y in range(-3, 16, 2): box((x, y, 1.0), (0.06, 2.0, 0.08), mat("cloture", (40, 35, 40), 0.7))
+    for y in (2, 9):
+        box((2.6, y, 1.4), (0.25, 0.25, 0.3), mat("lanterne", (255, 170, 60), 0.3, 5.0), 0.02)
+        bpy.ops.object.light_add(type='POINT', location=(2.6, y, 1.6)); L = bpy.context.object.data; L.energy = 60; L.color = srgb((255, 170, 80))
+    box((0, 6, 0.01), (1.8, 20, 0.02), mat("cheminterre", (70, 60, 50), 0.95))
     sphere((-15, 50, 30), 3, mat("lune", (240, 240, 255), 0.5, 4.0), seg=16)
-    bpy.ops.object.light_add(type='POINT', location=(0, -2, 3)); L = bpy.context.object.data; L.energy = 400; L.color = srgb((180, 200, 255))
+    bpy.ops.object.light_add(type='POINT', location=(0, -2, 3)); L = bpy.context.object.data; L.energy = 900; L.color = srgb((180, 200, 255))
     return {"centre": (0, 0), "gauche": (-2.5, 0), "droite": (2.5, 0), "chemin": (0, 8), "manoir": (0, 15)}
 
 

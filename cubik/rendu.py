@@ -81,10 +81,11 @@ def camera(cam, preset, acteurs, persos, u):
     # Plans moyens : masquer les meubles du décor entre la caméra et les personnages (sol et murs gardés)
     vd = d.normalized()
     for o in bpy.data.objects:
-        if o.type != 'MESH' or o.parent is not None or max(o.dimensions) > 6:
+        dm = sorted(o.dimensions)
+        if o.type != 'MESH' or o.parent is not None or dm[1] > 6:  # sols et murs gardés
             continue
         r = o.location - cam.location; along = r.dot(vd); lat = (r - vd * along).length
-        o.hide_render = kind == "moyen" and 0 < along < d.length - 1.0 and lat < 1.8
+        o.hide_render = -dm[2] / 2 < along < d.length - 1.0 and lat < 1.5 + dm[2] / 2
     rim = bpy.data.objects.get("rim")
     if rim:  # contre-jour qui détache les personnages du fond
         rim.location = (c.x - 1.0, c.y + 2.2, 3.2)
