@@ -1,0 +1,38 @@
+{
+ "id": "bobby",
+ "nom": "Bobby",
+ "role": "le gaffeur gourmand, fait rire",
+ "haut": [
+  230,
+  60,
+  60
+ ],
+ "bas": [
+  50,
+  60,
+  80
+ ],
+ "cheveux": [
+  220,
+  180,
+  80
+ ],
+ "peau": [
+  230,
+  180,
+  140
+ ],
+ "coiffure": "court",
+ "accessoires": [
+  {
+   "type": "casquette",
+   "couleur": [
+    30,
+    120,
+    220
+   ]
+  }
+ ],
+ "taille": 1.05,
+ "voix": "a_definir"
+}

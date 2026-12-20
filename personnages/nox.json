@@ -1,0 +1,37 @@
+{
+ "id": "nox",
+ "nom": "Nox",
+ "role": "le malin, toujours un plan foireux",
+ "haut": [
+  120,
+  70,
+  200
+ ],
+ "bas": [
+  40,
+  40,
+  60
+ ],
+ "cheveux": [
+  30,
+  25,
+  30
+ ],
+ "peau": [
+  240,
+  200,
+  160
+ ],
+ "coiffure": "pique",
+ "accessoires": [
+  {
+   "type": "capuche",
+   "couleur": [
+    90,
+    50,
+    160
+   ]
+  }
+ ],
+ "voix": "a_definir"
+}

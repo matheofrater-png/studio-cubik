@@ -1,0 +1,33 @@
+{
+ "id": "lila",
+ "nom": "Lila",
+ "role": "la courageuse qui découvre la vérité",
+ "haut": [
+  255,
+  200,
+  40
+ ],
+ "bas": [
+  60,
+  90,
+  160
+ ],
+ "cheveux": [
+  150,
+  70,
+  40
+ ],
+ "peau": [
+  250,
+  215,
+  180
+ ],
+ "coiffure": "queue",
+ "accessoires": [],
+ "logo": [
+  255,
+  255,
+  255
+ ],
+ "voix": "a_definir"
+}
