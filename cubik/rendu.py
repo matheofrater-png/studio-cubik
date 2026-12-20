@@ -1,3 +1,4 @@
+import math
 """Scénario JSON -> images PNG 9:16 (Blender/Cycles, sans écran).
 
 python -m cubik.rendu scenarios/ID.json rendus/ID/images [--timing rendus/ID/timing.json] [--debut N --fin N] [--apercu]
@@ -68,11 +69,22 @@ def camera(cam, preset, acteurs, persos, u):
     else:  # large
         lens, f, dist, h, z = 26, 6.0, (6.5 + span * 1.5) * push, 2.6, 1.3
     cam.data.lens = lens
-    cam.location = (c.x + dx, c.y - dist, h)
+    ang = 0.0
+    if kind == "moyen" and len(pts) > 1 and span > 0.8:  # plan en biais : les deux persos se rapprochent à l'image
+        ang = math.acos(min(1.0, 0.8 / span)) * (1 if (pts[0].x - pts[-1].x) < 0 else -1)
+        dist, dx = 5.2 * push, 0.0
+    cam.location = (c.x + dx + math.sin(ang) * dist, c.y - math.cos(ang) * dist, h)
     cible_v = Vector((c.x, c.y, z)); d = cible_v - cam.location
     cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
     cam.data.dof.use_dof = True; cam.data.dof.focus_distance = d.length; cam.data.dof.aperture_fstop = f
-    cam.data.clip_start = max(0.1, d.length - (1.6 if kind != "moyen" else 2.2)) if kind in ("gros", "contre", "moyen") else 0.1  # pas de meuble devant
+    cam.data.clip_start = max(0.1, d.length - 1.6) if kind in ("gros", "contre") else 0.1
+    # Plans moyens : masquer les meubles du décor entre la caméra et les personnages (sol et murs gardés)
+    vd = d.normalized()
+    for o in bpy.data.objects:
+        if o.type != 'MESH' or o.parent is not None or max(o.dimensions) > 6:
+            continue
+        r = o.location - cam.location; along = r.dot(vd); lat = (r - vd * along).length
+        o.hide_render = kind == "moyen" and 0 < along < d.length - 1.0 and lat < 1.8
     rim = bpy.data.objects.get("rim")
     if rim:  # contre-jour qui détache les personnages du fond
         rim.location = (c.x - 1.0, c.y + 2.2, 3.2)

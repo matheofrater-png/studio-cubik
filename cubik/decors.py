@@ -19,6 +19,57 @@ def _arbre(x, y, s=1.0, col=(80, 160, 70)):
     box((x, y, 4.0 * s), (1.2 * s, 1.2 * s, 0.8 * s), mat("feuille" + str(col), col, 0.8), 0.08)
 
 
+# --- Accessoires réutilisables (détails de décor) ---
+def _livres(x, y, z, n=5, axe="x"):
+    pal = [(200, 60, 60), (60, 120, 200), (240, 190, 60), (80, 160, 90), (150, 90, 180), (230, 230, 220)]
+    for k in range(n):
+        h = R.uniform(0.28, 0.4); c = pal[R.randrange(6)]
+        off = k * 0.09 - n * 0.045
+        loc = (x + off, y, z + h / 2) if axe == "x" else (x, y + off, z + h / 2)
+        box(loc, (0.08, 0.24, h) if axe == "x" else (0.24, 0.08, h), mat("livre" + str(c), c, 0.7), 0.005)
+
+
+def _etagere(x, y, rotz=False, w=2.0, niveaux=3):
+    b = mat("etagere", (140, 95, 60), 0.7)
+    for k in range(niveaux):
+        z = 0.6 + k * 0.7
+        box((x, y, z), (0.35, w, 0.06) if rotz else (w, 0.35, 0.06), b, 0.01)
+        if rotz:
+            for j in range(3): _livres(x, y - w / 3 + j * w / 3, z + 0.03, R.randint(3, 6), "y")
+        else:
+            for j in range(3): _livres(x - w / 3 + j * w / 3, y, z + 0.03, R.randint(3, 6), "x")
+
+
+def _plante(x, y, s=1.0):
+    box((x, y, 0.25 * s), (0.4 * s, 0.4 * s, 0.5 * s), mat("pot", (190, 100, 70), 0.6), 0.03)
+    for k in range(5):
+        a = k * 1.25
+        box((x + 0.15 * s * math.cos(a), y + 0.15 * s * math.sin(a), (0.7 + 0.12 * (k % 2)) * s), (0.18 * s, 0.18 * s, 0.5 * s),
+            mat("feuillage", (70, 150, 70), 0.7), 0.04, rot=(0.25 * math.sin(a), 0.25 * math.cos(a), a))
+
+
+def _horloge(x, y, z):
+    cyl((x, y, z), 0.35, 0.06, mat("horloge", (245, 245, 240), 0.4), rot=(math.pi / 2, 0, 0), v=24)
+    for a, l in ((0.5, 0.2), (2.2, 0.27)):
+        box((x + l / 2 * math.sin(a), y - 0.05, z + l / 2 * math.cos(a)), (0.03, 0.01, l), mat("aiguille", (20, 20, 25), 0.4), 0, rot=(0, a, 0))
+
+
+def _affiche(x, y, z, c, rotz=0.0, w=0.9, h=1.2):
+    box((x, y, z), (w, 0.03, h), mat("affiche" + str(c), c, 0.6), 0, rot=(0, 0, rotz))
+    box((x, y - 0.02 if rotz == 0 else y, z + h * 0.25), (w * 0.7, 0.02, h * 0.2), mat("afftxt", (250, 250, 250), 0.6), 0, rot=(0, 0, rotz))
+
+
+def _plafonnier(x, y, z):
+    box((x, y, z), (1.6, 0.5, 0.06), mat("neon", (255, 250, 235), 0.3, 3.0), 0.01)
+
+
+def _chaise(x, y, col=(220, 90, 70)):
+    m = mat("chaise" + str(col), col, 0.5); pied = mat("piedch", (70, 70, 80), 0.4, metal=0.6)
+    box((x, y, 0.5), (0.5, 0.5, 0.06), m, 0.02); box((x, y + 0.24, 0.8), (0.5, 0.05, 0.55), m, 0.02)
+    for dx in (-0.2, 0.2):
+        for dy in (-0.2, 0.2): box((x + dx, y + dy, 0.25), (0.05, 0.05, 0.5), pied)
+
+
 def ville():
     _monde((150, 200, 255), 1.0, 3.5)
     box((0, 0, -0.05), (300, 300, 0.1), mat("herbe", (95, 170, 80), 0.9))
@@ -58,6 +109,26 @@ def ecole():
             for dx in (-0.8, 0.8):
                 box((i + dx, j, 0.4), (0.08, 0.8, 0.8), pied)
     box((0, 5.2, 0.85), (2.6, 1.2, 0.12), mat("bureauprof", (150, 100, 60), 0.6), 0.03)
+    box((0, 5.2, 0.42), (2.5, 1.1, 0.8), mat("bureauprof", (150, 100, 60), 0.6), 0.03)
+    _livres(-0.8, 5.2, 0.91, 4); box((0.7, 5.0, 0.95), (0.5, 0.35, 0.08), mat("cahier", (240, 240, 235), 0.7), 0.01)
+    sphere((1.0, 5.4, 1.0), 0.09, mat("pomme", (220, 40, 40), 0.4))
+    for k in range(-6, 7):  # lattes de parquet
+        box((k * 1.2, 0, 0.002), (0.02, 14, 0.004), mat("joint", (150, 115, 80), 0.8))
+    box((0, 6.84, 0.1), (16, 0.04, 0.2), mat("plinthe", (120, 90, 60), 0.6)); box((-7.84, 0, 0.1), (0.04, 14, 0.2), mat("plinthe", (120, 90, 60), 0.6))
+    craie = mat("craie", (245, 245, 245), 0.6, 0.4)
+    for k in range(4): box((-2.6 + k * 0.5 + R.uniform(0, 0.2), 6.74, 3.6 - k * 0.35), (R.uniform(0.6, 1.4), 0.01, 0.06), craie)
+    box((1.6, 6.74, 3.0), (1.2, 0.01, 0.06), craie); box((1.6, 6.74, 2.6), (0.9, 0.01, 0.06), craie)
+    _horloge(-5.5, 6.82, 4.6)
+    for i, c in enumerate([(240, 180, 60), (90, 170, 230), (230, 100, 120)]):
+        _affiche(4.6 + i * 1.1, 6.83, 3.4, c, w=0.8, h=1.0)
+    _etagere(-7.6, 3.5, True, 3.0); _etagere(-7.6, -1.0, True, 3.0); _plante(6.8, 5.8, 1.2); _plante(-6.8, -5.5, 1.1)
+    for i in (-4, 0, 4):
+        for j in (-3.5, -1, 1.5):
+            _chaise(i - 0.45, j - 0.75); _chaise(i + 0.45, j - 0.75, (90, 140, 220))
+            box((i + R.uniform(-0.6, 0.6), j + R.uniform(-0.2, 0.2), 0.87), (0.45, 0.32, 0.04), mat("cahierb", (R.choice([(240, 240, 235), (250, 220, 120), (170, 210, 250)])), 0.7), 0.005, rot=(0, 0, R.uniform(-0.4, 0.4)))
+            box((i + R.uniform(-0.5, 0.5), j + 0.3, 0.87), (0.25, 0.03, 0.03), mat("crayon", (250, 200, 40), 0.5), 0, rot=(0, 0, R.uniform(0, 3)))
+    for x in (-4, 0, 4):
+        for y in (-3, 1.5): _plafonnier(x, y, 5.9)
     return {"centre": (0, 0.2), "tableau": (0, 5.8), "prof": (1.6, 5.0), "rang1": (-2, -0.2), "rang2": (2, -0.2), "fond": (0, -5)}
 
 
