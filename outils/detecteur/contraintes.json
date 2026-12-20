@@ -1,0 +1,6 @@
+{"_aide": "Ce qu'on sait faire sans abonnement payant (animation en code, notre voix). Le détecteur ne retient que ces styles pour la recette, et écarte les tags interdits.",
+ "styles_faisables": {"2d_code": "Personnages en formes simples dessinés en Python (machine brainrot)", "2d_mignon": "Proche du 2d_code : on peut s'en inspirer", "3d_blocs": "Pas faisable tel quel : on en garde les mécaniques, rendues en 2D"},
+ "style_par_defaut": "2d_code",
+ "tags_interdits": ["pub", "fruits_ia", "ia_100", "reference_pop"],
+ "_pourquoi_reference_pop": "Reprendre l'univers d'un jeu ou d'un film (Stardew, Totoro…) = droits d'auteur. On garde l'idée d'un clin d'œil, pas les personnages."
+}

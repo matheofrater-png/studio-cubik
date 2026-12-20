@@ -1,0 +1,117 @@
+{
+ "_aide": "Signaux venus du web (études, presse, Creative Center). poids : +1 fort atout, -1 à éviter. Le détecteur les ajoute au score des tags. Mettre à jour chaque semaine, garder la source.",
+ "signaux": [
+  {
+   "date": "2026-12-13",
+   "tag": "histoire",
+   "poids": 0.6,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "Storytelling : 41 % → 51 % des vidéos classées (2025 → 2026). 24 des 100 vidéos les plus vues."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "plus_d_une_minute",
+   "poids": 0.4,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "Vidéos de plus d'1 min : 32 % → 46 %. Condition du Creator Rewards."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "sans_visage",
+   "poids": 0.3,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "Contenu sans visage : 5 % → 10 % (tendance, pas un chiffre stable)."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "son_original",
+   "poids": 0.3,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "80 % des TikToks 2026 utilisent un son original."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "fruits_ia",
+   "poids": -1.0,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "« AI fruit dramas » : 812 M de vues mais médiane 2 500 vues sur 1 218 vidéos. Saturé, en plus du risque de retrait (12 épisodes sur 22 de Fruit Love Island supprimés, designrush)."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "ia_100",
+   "poids": -0.8,
+   "source": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review",
+   "note": "« AI story animations » : médiane 115 800 vues, sous la médiane générale (132 500). Et risque d'exclusion du Creator Rewards (source non officielle)."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "feuilleton",
+   "poids": 0.5,
+   "source": "https://news.designrush.com/tiktok-series-fruit-love-island-ai-format-risk",
+   "note": "Épisodes quotidiens + cliffhanger + vote du public : 10 à 15 M de vues par épisode pour Fruit Love Island."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "participatif",
+   "poids": 0.4,
+   "source": "https://news.designrush.com/tiktok-series-fruit-love-island-ai-format-risk",
+   "note": "Le public vote et ses commentaires sont repris dans l'épisode suivant."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "pub",
+   "poids": -1.0,
+   "source": "règle interne",
+   "note": "Contenu sponsorisé : sans objet pour nous."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "danger",
+   "poids": -0.3,
+   "source": "règle interne (public de 13 à 17 ans)",
+   "note": "Ça marche (mort, lave), mais seulement en version absurde et impossible à imiter."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "fete",
+   "poids": 0.3,
+   "source": "recherche TikTok « dans cette ville animation »",
+   "note": "« Tout le monde fait la fête sauf moi » : 353,7K j'aime, la vidéo la plus aimée du format."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "mystere_ecole",
+   "poids": 0.6,
+   "source": "recherche TikTok « dans mon école histoire »",
+   "note": "Thrillers au lycée en plusieurs parties (téléphones qui vibrent, confinement) : 6 comptes entre 59K et 197K j'aime en un mois. Thème intrusion à éviter (13-17 ans)."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "moque_revanche",
+   "poids": 0.6,
+   "source": "recherche TikTok « brainrot français »",
+   "note": "Fruits IA français : « Ils riaient de ma peau… » 1,7M j'aime, « faux pauvre » 505K. Héros moqué puis revanche, émotion triste, Partie 1/2."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "feuilleton",
+   "poids": 0.3,
+   "source": "recherche TikTok",
+   "note": "« Partie 1 / Partie 2 » présent dans la moitié des vidéos FR les plus aimées relevées (lycée, fruits IA)."
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "regle_absurde",
+   "poids": -0.2,
+   "source": "recherche TikTok « dans cette ville animation »",
+   "note": "Au moins 6 comptes copient « Dans cette ville » : début de saturation. Changer la 1re phrase (« Dans mon lycée… »)."
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "public_large",
+   "poids": 0.5,
+   "source": "vidéo envoyée par Matheo (@marc.vgt_, voir references/2026-12-15_marc_vgt_TAM.md)",
+   "note": "Règle du TAM : un sujet qui concerne beaucoup de gens (étage supérieur : se sentir mieux, être accepté…) monte plus haut. Commencer large, puis réduire vers l'idée."
+  }
+ ]
+}

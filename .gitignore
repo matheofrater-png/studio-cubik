@@ -1,0 +1,6 @@
+rendus/
+__pycache__/
+*.pyc
+*.mp4
+*.png
+!personnages/**/*.png
