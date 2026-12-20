@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-20_cadeau_p1",
+ "partie": 1,
+ "titre": "Un seul cadeau pour deux (1/2)",
+ "decor": "maison",
+ "noel": true,
+ "personnages": [
+  "leo",
+  "sam"
+ ],
+ "plans": [
+  {
+   "perso": "narrateur",
+   "texte": "Le soir de Noël, sous le sapin, il n'y avait qu'un seul cadeau.",
+   "cam": "large",
+   "ecran": "UN SEUL CADEAU POUR DEUX",
+   "sfx": "reveal",
+   "acteurs": {
+    "leo": {
+     "place": [
+      -2.6,
+      1.4
+     ],
+     "emotion": "surpris"
+    },
+    "sam": {
+     "place": [
+      -4.6,
+      1.4
+     ],
+     "emotion": "joie"
+    }
+   }
+  },
+  {
+   "perso": "sam",
+   "texte": "Sur l'étiquette, c'est écrit : pour le meilleur des deux.",
+   "cam": "gros:sam",
+   "acteurs": {
+    "sam": {
+     "emotion": "malin"
+    }
+   }
+  },
+  {
+   "perso": "leo",
+   "texte": "Alors c'est pour moi. Moi, au moins, je suis sage.",
+   "cam": "gros:leo",
+   "acteurs": {
+    "leo": {
+     "emotion": "malin"
+    }
+   }
+  },
+  {
+   "perso": "sam",
+   "texte": "Sage ? T'as cassé la télé hier soir !",
+   "cam": "contre:sam",
+   "sfx": "boom",
+   "acteurs": {
+    "sam": {
+     "emotion": "colere",
+     "geste": "bras"
+    }
+   }
+  },
+  {
+   "perso": "leo",
+   "texte": "Bon… on le partage ? Moitié-moitié ?",
+   "cam": "moyen:leo,sam",
+   "acteurs": {
+    "leo": {
+     "emotion": "triste"
+    },
+    "sam": {
+     "emotion": "neutre"
+    }
+   }
+  },
+  {
+   "perso": "narrateur",
+   "texte": "Mais au moment de l'ouvrir… le cadeau s'est mis à parler.",
+   "cam": "plongee",
+   "sfx": "sting",
+   "acteurs": {
+    "leo": {
+     "emotion": "peur",
+     "geste": "peur"
+    },
+    "sam": {
+     "emotion": "peur",
+     "geste": "peur"
+    }
+   }
+  },
+  {
+   "perso": "leo",
+   "texte": "Sam… t'as entendu ça, toi aussi ?",
+   "cam": "gros:leo",
+   "ecran": "PARTIE 2 SUR LE COMPTE",
+   "sfx": "drop",
+   "acteurs": {
+    "leo": {
+     "emotion": "peur"
+    }
+   }
+  }
+ ],
+ "publication": {
+  "titre_youtube": "Un seul cadeau pour deux… et il parle 😳 (partie 1)",
+  "legende_tiktok": "Un seul cadeau sous le sapin, et Léo et Sam le veulent tous les deux… Toi, tu le partagerais ? Partie 2 sur le compte. Contenu généré par IA.",
+  "hashtags": [
+   "#histoireanimee",
+   "#noel",
+   "#leoetsam",
+   "#animation3d",
+   "#storytime"
+  ]
+ },
+ "chaine": {
+  "veille": "Noël = moment n°1 de la saison sur TikTok (tendances Noël 2026, gensdinternet.fr 24/11/2026)",
+  "espion": "niche « et si » saturée en FR (@etsi5050 281 K) ; peu de séries 3D cubiques en 2 parties en FR",
+  "detecteur_tam": "TAM 3/3 : la fête (x9,9) + compétition à un seul gagnant (x2,7)",
+  "stats": "bilan 14/12 : contraste Léo gris / Sam orange dès la 1re image",
+  "checklist": "ok : accroche ≤ 6 mots, rebondissement à 65 %, fin à commenter, 5 hashtags de niche, label IA"
+ }
+}

@@ -95,6 +95,10 @@ def camera(cam, preset, acteurs, persos, u):
 def construire(scn):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     pl = decors.DECORS[scn["decor"]]()
+    if scn.get("noel"):  # habillage de saison : sapin + cadeau (place « cadeau »)
+        n = scn["noel"] if isinstance(scn["noel"], dict) else {}
+        decors.noel(*n.get("sapin", (-5.0, 3.5)), cadeau=tuple(n.get("cadeau", (-3.6, 2.6))))
+        c = n.get("cadeau", (-3.6, 2.6)); pl["sapin"] = (c[0] + 1.0, c[1] - 1.0)
     persos = {a: Perso(json.load(open(os.path.join(RACINE, "personnages", a + ".json")))) for a in scn["personnages"]}
     bpy.ops.object.camera_add(); cam = bpy.context.object; cam.data.lens = 26
     bpy.ops.object.light_add(type='AREA'); r = bpy.context.object; r.name = "rim"

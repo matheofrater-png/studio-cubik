@@ -211,3 +211,20 @@ def mystere():
 
 
 DECORS = {"ville": ville, "ecole": ecole, "maison": maison, "mystere": mystere}
+
+
+def noel(x, y, cadeau=(0.0, 1.2)):
+    """Habillage de Noël : sapin cubique, guirlande lumineuse, un gros cadeau à la place `cadeau`."""
+    box((x, y, 0.3), (0.5, 0.5, 0.6), mat("tronc", (110, 75, 45), 0.9), 0.02)
+    v = mat("sapin", (40, 120, 60), 0.8)
+    for k, s in enumerate((2.0, 1.5, 1.0, 0.55)):
+        box((x, y, 0.9 + k * 0.7), (s, s, 0.7), v, 0.05)
+    box((x, y, 3.85), (0.35, 0.35, 0.35), mat("etoile", (255, 210, 60), 0.3, 6.0), 0.02, rot=(0, 0, 0.78))
+    for k in range(18):
+        a = k * 1.1; r = 1.0 - (k / 18) * 0.7
+        sphere((x + r * math.cos(a), y + r * math.sin(a), 1.0 + k * 0.15), 0.06,
+               mat("boule" + str(k % 3), [(255, 60, 60), (255, 220, 80), (80, 180, 255)][k % 3], 0.3, 3.0), None, 8)
+    cx, cy = cadeau
+    box((cx, cy, 0.35), (0.8, 0.8, 0.7), mat("cadeau", (200, 30, 50), 0.4), 0.03)
+    box((cx, cy, 0.35), (0.82, 0.16, 0.72), mat("ruban", (255, 215, 80), 0.3, metal=0.4), 0.01)
+    box((cx, cy, 0.35), (0.16, 0.82, 0.72), mat("ruban", (255, 215, 80), 0.3, metal=0.4), 0.01)
