@@ -1,0 +1,722 @@
+[
+ {
+  "n": 1,
+  "duree": 2.5,
+  "visuel": "Un gant gris peint une croix rouge sur une porte en bois, la peinture coule",
+  "persos": "chef",
+  "decor": "rue_nuit",
+  "cadrage": "très gros plan",
+  "camera": "fixe, léger tremblé",
+  "action": "le pinceau trace la croix",
+  "emotion": "menace",
+  "dialogue": "PÉPIN (off) : Quand ils peignent une croix rouge sur ta porte…",
+  "sfx": "pinceau mouillé, sirène lointaine",
+  "transition": "coupe sèche",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme close-up. Scene: Un gant gris peint une croix rouge sur une porte en bois, la peinture coule (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Chef des Ramasseurs: tall man with a dark green lime head with a scar across it, grey rubber raincoat, red armband, black visor helmet raised, handheld red scanner. Mood: menace.",
+  "prompt_video": "fixe, léger tremblé; le pinceau trace la croix; expression: menace; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/chef.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 2,
+  "duree": 2.5,
+  "visuel": "L'œil de Pépin à travers le trou de la serrure, reflet rouge dans la pupille",
+  "persos": "pepin",
+  "decor": "rue_nuit",
+  "cadrage": "très gros plan",
+  "camera": "push-in lent",
+  "action": "il retient son souffle",
+  "emotion": "peur",
+  "dialogue": "PÉPIN (off) : …il te reste une nuit.",
+  "sfx": "battement de cœur",
+  "transition": "fondu au blanc rapide",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme close-up. Scene: L'œil de Pépin à travers le trou de la serrure, reflet rouge dans la pupille (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: peur.",
+  "prompt_video": "push-in lent; il retient son souffle; expression: peur; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 3,
+  "duree": 3,
+  "visuel": "Vergeville au matin vue du ciel, toits pastel, marché, affiches géantes du maire",
+  "persos": "",
+  "decor": "ville",
+  "cadrage": "plan très large, plongée",
+  "camera": "drone qui descend",
+  "action": "la ville s'éveille",
+  "emotion": "émerveillement",
+  "dialogue": "PÉPIN (off) : À Vergeville, il y a une seule règle.",
+  "sfx": "oiseaux, cloches",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme wide shot, high angle. Scene: Vergeville au matin vue du ciel, toits pastel, marché, affiches géantes du maire (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: none. Mood: émerveillement.",
+  "prompt_video": "drone qui descend; la ville s'éveille; expression: émerveillement; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 4,
+  "duree": 2.5,
+  "visuel": "Affiche géante du maire Lustre souriant, slogan UNE VILLE SANS TACHES",
+  "persos": "maire",
+  "decor": "ville",
+  "cadrage": "plan moyen",
+  "camera": "travelling latéral",
+  "action": "l'affiche domine la rue",
+  "emotion": "malaise",
+  "dialogue": "PÉPIN (off) : Pas de taches.",
+  "sfx": "vent, papier",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Affiche géante du maire Lustre souriant, slogan UNE VILLE SANS TACHES (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: Maire Lustre: slim man with a perfectly polished waxy golden pear head, shiny like plastic, flawless white smile, white three-piece suit, gold cufflinks. Mood: malaise.",
+  "prompt_video": "travelling latéral; l'affiche domine la rue; expression: malaise; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/maire.png",
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 5,
+  "duree": 3,
+  "visuel": "Au marché, une vieille banane cache ses taches sous un grand chapeau, les passants détournent le regard",
+  "persos": "banane",
+  "decor": "ville",
+  "cadrage": "plan moyen",
+  "camera": "caméra qui la suit",
+  "action": "elle baisse la tête",
+  "emotion": "honte",
+  "dialogue": "PÉPIN (off) : Quand tu vieillis, tu les caches.",
+  "sfx": "brouhaha de marché",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Au marché, une vieille banane cache ses taches sous un grand chapeau, les passants détournent le regard (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: Vieille banane: old woman with a banana head covered in brown spots, hiding under a wide straw hat, flower dress, wicker basket. Mood: honte.",
+  "prompt_video": "caméra qui la suit; elle baisse la tête; expression: honte; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/banane.png",
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 6,
+  "duree": 3,
+  "visuel": "Mamie devant un miroir rond poudre ses taches brunes",
+  "persos": "mamie",
+  "decor": "cuisine",
+  "cadrage": "plan moyen sur reflet",
+  "camera": "push-in lent",
+  "action": "elle tapote la houppette",
+  "emotion": "tristesse discrète",
+  "dialogue": "PÉPIN (off) : Ma mamie, elle les cache depuis des années.",
+  "sfx": "bouilloire",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Mamie devant un miroir rond poudre ses taches brunes (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: tristesse discrète.",
+  "prompt_video": "push-in lent; elle tapote la houppette; expression: tristesse discrète; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 7,
+  "duree": 2.5,
+  "visuel": "Pépin à table devant son bol la regarde",
+  "persos": "pepin",
+  "decor": "cuisine",
+  "cadrage": "gros plan",
+  "camera": "fixe",
+  "action": "petit sourire triste",
+  "emotion": "tendresse",
+  "dialogue": "PÉPIN : Mamie, t'es belle comme ça.",
+  "sfx": "cuillère sur bol",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Pépin à table devant son bol la regarde (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: tendresse.",
+  "prompt_video": "fixe; petit sourire triste; expression: tendresse; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 8,
+  "duree": 3,
+  "visuel": "Mamie se retourne, sourit, yeux humides",
+  "persos": "mamie",
+  "decor": "cuisine",
+  "cadrage": "gros plan",
+  "camera": "léger panoramique",
+  "action": "elle pose la houppette",
+  "emotion": "émotion contenue",
+  "dialogue": "MAMIE : Mange, mon pépin. Tu vas être en retard.",
+  "sfx": "",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Mamie se retourne, sourit, yeux humides (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: émotion contenue.",
+  "prompt_video": "léger panoramique; elle pose la houppette; expression: émotion contenue; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 9,
+  "duree": 3,
+  "visuel": "Pépin revient de l'école en courant puis s'arrête net",
+  "persos": "pepin",
+  "decor": "ville",
+  "cadrage": "plan moyen",
+  "camera": "travelling arrière",
+  "action": "il freine, sac qui balance",
+  "emotion": "insouciance puis arrêt",
+  "dialogue": "",
+  "sfx": "pas qui courent, dérapage",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Pépin revient de l'école en courant puis s'arrête net (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: insouciance puis arrêt.",
+  "prompt_video": "travelling arrière; il freine, sac qui balance; expression: insouciance puis arrêt; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 10,
+  "duree": 2.5,
+  "visuel": "La croix rouge sur la porte de leur maison, voisins derrière les rideaux",
+  "persos": "",
+  "decor": "ville",
+  "cadrage": "plan large depuis Pépin",
+  "camera": "dolly-in rapide",
+  "action": "les rideaux se ferment un à un",
+  "emotion": "choc",
+  "dialogue": "",
+  "sfx": "coup de musique grave",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. wide shot. Scene: La croix rouge sur la porte de leur maison, voisins derrière les rideaux (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: none. Mood: choc.",
+  "prompt_video": "dolly-in rapide; les rideaux se ferment un à un; expression: choc; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 11,
+  "duree": 2.5,
+  "visuel": "Visage de Pépin sous le choc, son sac tombe",
+  "persos": "pepin",
+  "decor": "ville",
+  "cadrage": "gros plan",
+  "camera": "léger zoom rapide",
+  "action": "le sac glisse de son épaule",
+  "emotion": "sidération",
+  "dialogue": "",
+  "sfx": "sac qui tombe",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Visage de Pépin sous le choc, son sac tombe (FR). Setting: Vergeville, colourful european-style town of fruit people, cobblestone streets, pastel houses, open-air market, giant billboards of a smiling pear mayor. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: sidération.",
+  "prompt_video": "léger zoom rapide; le sac glisse de son épaule; expression: sidération; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_ville.png"
+  ]
+ },
+ {
+  "n": 12,
+  "duree": 3.5,
+  "visuel": "Mamie assise calmement dans la cuisine en fin de journée, tient un pendentif",
+  "persos": "mamie",
+  "decor": "cuisine",
+  "cadrage": "plan moyen",
+  "camera": "fixe",
+  "action": "elle tapote la chaise à côté",
+  "emotion": "calme résigné",
+  "dialogue": "MAMIE : Je sais. Viens, assieds-toi.",
+  "sfx": "horloge",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Mamie assise calmement dans la cuisine en fin de journée, tient un pendentif (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: calme résigné.",
+  "prompt_video": "fixe; elle tapote la chaise à côté; expression: calme résigné; 3.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 13,
+  "duree": 3,
+  "visuel": "Pendentif graine dorée dans la paume ridée de Mamie",
+  "persos": "mamie",
+  "decor": "cuisine",
+  "cadrage": "macro insert",
+  "camera": "rack focus",
+  "action": "elle ouvre la main",
+  "emotion": "nostalgie",
+  "dialogue": "MAMIE : Ton père me l'a donné. Avant de partir.",
+  "sfx": "musique douce",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. insert shot, macro insert shot. Scene: Pendentif graine dorée dans la paume ridée de Mamie (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: nostalgie.",
+  "prompt_video": "rack focus; elle ouvre la main; expression: nostalgie; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 14,
+  "duree": 2.5,
+  "visuel": "Pépin serre le pendentif, larmes aux yeux",
+  "persos": "pepin",
+  "decor": "cuisine",
+  "cadrage": "gros plan",
+  "camera": "push-in",
+  "action": "il redresse la tête",
+  "emotion": "détermination",
+  "dialogue": "PÉPIN : Personne ne t'emmènera.",
+  "sfx": "montée musicale",
+  "transition": "fondu nuit",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Pépin serre le pendentif, larmes aux yeux (FR). Setting: cosy small kitchen of an old house, morning golden light through lace curtains, round mirror, wooden table, copper pots, potted plants. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: détermination.",
+  "prompt_video": "push-in; il redresse la tête; expression: détermination; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_cuisine.png"
+  ]
+ },
+ {
+  "n": 15,
+  "duree": 3,
+  "visuel": "Pépin soulève une trappe du plancher et aide Mamie à descendre à la lampe torche",
+  "persos": "pepin,mamie",
+  "decor": "cave",
+  "cadrage": "plongée plan moyen",
+  "camera": "fixe",
+  "action": "il tient sa main",
+  "emotion": "urgence, tendresse",
+  "dialogue": "PÉPIN : Pas un bruit, d'accord ?",
+  "sfx": "bois qui grince",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot, high angle. Scene: Pépin soulève une trappe du plancher et aide Mamie à descendre à la lampe torche (FR). Setting: dusty cellar under the wooden floor, light rays through floorboards, jars and old crates. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack; Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: urgence, tendresse.",
+  "prompt_video": "fixe; il tient sa main; expression: urgence, tendresse; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/mamie.png",
+   "refs/decor_cave.png"
+  ]
+ },
+ {
+  "n": 16,
+  "duree": 3,
+  "visuel": "Camions noirs aux gyrophares orange, les Ramasseurs descendent en rang sous la pluie",
+  "persos": "ramasseurs",
+  "decor": "rue_nuit",
+  "cadrage": "contre-plongée large",
+  "camera": "ralenti",
+  "action": "bottes qui frappent les flaques",
+  "emotion": "menace",
+  "dialogue": "",
+  "sfx": "moteurs, sirène, pluie, bottes",
+  "transition": "coupe sèche",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. low angle. Scene: Camions noirs aux gyrophares orange, les Ramasseurs descendent en rang sous la pluie (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Ramasseurs: faceless squad of men with lime heads, grey rubber raincoats, red armbands, black visor helmets lowered. Mood: menace.",
+  "prompt_video": "ralenti; bottes qui frappent les flaques; expression: menace; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/ramasseurs.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 17,
+  "duree": 2,
+  "visuel": "La porte d'entrée vole en éclats",
+  "persos": "ramasseurs",
+  "decor": "cuisine_nuit",
+  "cadrage": "plan moyen intérieur",
+  "camera": "fixe, choc",
+  "action": "éclats de bois",
+  "emotion": "violence",
+  "dialogue": "",
+  "sfx": "fracas",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: La porte d'entrée vole en éclats (FR). Setting: same cosy kitchen at night, dark, rain on the window, orange street light, broken front door. Characters: Ramasseurs: faceless squad of men with lime heads, grey rubber raincoats, red armbands, black visor helmets lowered. Mood: violence.",
+  "prompt_video": "fixe, choc; éclats de bois; expression: violence; 2s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/ramasseurs.png",
+   "refs/decor_cuisine_nuit.png"
+  ]
+ },
+ {
+  "n": 18,
+  "duree": 3,
+  "visuel": "Le chef face à Pépin en pyjama",
+  "persos": "chef,pepin",
+  "decor": "cuisine_nuit",
+  "cadrage": "contre-plongée sur le chef",
+  "camera": "léger travelling avant",
+  "action": "il se penche vers Pépin",
+  "emotion": "domination",
+  "dialogue": "CHEF : Où est la vieille ?",
+  "sfx": "pluie dehors",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. low angle. Scene: Le chef face à Pépin en pyjama (FR). Setting: same cosy kitchen at night, dark, rain on the window, orange street light, broken front door. Characters: Chef des Ramasseurs: tall man with a dark green lime head with a scar across it, grey rubber raincoat, red armband, black visor helmet raised, handheld red scanner; Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: domination.",
+  "prompt_video": "léger travelling avant; il se penche vers Pépin; expression: domination; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/chef.png",
+   "refs/pepin.png",
+   "refs/decor_cuisine_nuit.png"
+  ]
+ },
+ {
+  "n": 19,
+  "duree": 2.5,
+  "visuel": "Pépin ment, menton qui tremble",
+  "persos": "pepin",
+  "decor": "cuisine_nuit",
+  "cadrage": "gros plan",
+  "camera": "fixe",
+  "action": "il serre les poings",
+  "emotion": "peur, courage",
+  "dialogue": "PÉPIN : Elle… elle est partie. Hier.",
+  "sfx": "",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Pépin ment, menton qui tremble (FR). Setting: same cosy kitchen at night, dark, rain on the window, orange street light, broken front door. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: peur, courage.",
+  "prompt_video": "fixe; il serre les poings; expression: peur, courage; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_cuisine_nuit.png"
+  ]
+ },
+ {
+  "n": 20,
+  "duree": 3,
+  "visuel": "Le scanner rouge du chef balaie le plancher, bip de plus en plus rapide",
+  "persos": "chef",
+  "decor": "cuisine_nuit",
+  "cadrage": "insert au ras du sol",
+  "camera": "travelling latéral bas",
+  "action": "le scanner s'approche de la trappe",
+  "emotion": "suspense",
+  "dialogue": "",
+  "sfx": "bips qui accélèrent",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. insert shot. Scene: Le scanner rouge du chef balaie le plancher, bip de plus en plus rapide (FR). Setting: same cosy kitchen at night, dark, rain on the window, orange street light, broken front door. Characters: Chef des Ramasseurs: tall man with a dark green lime head with a scar across it, grey rubber raincoat, red armband, black visor helmet raised, handheld red scanner. Mood: suspense.",
+  "prompt_video": "travelling latéral bas; le scanner s'approche de la trappe; expression: suspense; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/chef.png",
+   "refs/decor_cuisine_nuit.png"
+  ]
+ },
+ {
+  "n": 21,
+  "duree": 2,
+  "visuel": "Dans la cave, Mamie retient un éternuement, poussière qui tombe",
+  "persos": "mamie",
+  "decor": "cave",
+  "cadrage": "gros plan",
+  "camera": "fixe",
+  "action": "main sur la bouche",
+  "emotion": "panique",
+  "dialogue": "",
+  "sfx": "silence tendu",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Dans la cave, Mamie retient un éternuement, poussière qui tombe (FR). Setting: dusty cellar under the wooden floor, light rays through floorboards, jars and old crates. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: panique.",
+  "prompt_video": "fixe; main sur la bouche; expression: panique; 2s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_cave.png"
+  ]
+ },
+ {
+  "n": 22,
+  "duree": 1.5,
+  "visuel": "La poussière jaillit entre les planches",
+  "persos": "",
+  "decor": "cuisine_nuit",
+  "cadrage": "plan serré sur le plancher",
+  "camera": "fixe",
+  "action": "nuage de poussière",
+  "emotion": "échec",
+  "dialogue": "",
+  "sfx": "éternuement étouffé",
+  "transition": "coupe sèche",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. plan serré sur le plancher. Scene: La poussière jaillit entre les planches (FR). Setting: same cosy kitchen at night, dark, rain on the window, orange street light, broken front door. Characters: none. Mood: échec.",
+  "prompt_video": "fixe; nuage de poussière; expression: échec; 1.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/decor_cuisine_nuit.png"
+  ]
+ },
+ {
+  "n": 23,
+  "duree": 3,
+  "visuel": "Les Ramasseurs arrachent la trappe et tirent Mamie sous la pluie, Pépin retenu",
+  "persos": "ramasseurs,mamie,pepin",
+  "decor": "rue_nuit",
+  "cadrage": "plan large",
+  "camera": "caméra à l'épaule",
+  "action": "Pépin se débat",
+  "emotion": "désespoir",
+  "dialogue": "PÉPIN : MAMIE !",
+  "sfx": "pluie, cris",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. wide shot. Scene: Les Ramasseurs arrachent la trappe et tirent Mamie sous la pluie, Pépin retenu (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Ramasseurs: faceless squad of men with lime heads, grey rubber raincoats, red armbands, black visor helmets lowered; Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant; Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: désespoir.",
+  "prompt_video": "caméra à l'épaule; Pépin se débat; expression: désespoir; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/ramasseurs.png",
+   "refs/mamie.png",
+   "refs/pepin.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 24,
+  "duree": 3,
+  "visuel": "Mamie derrière la grille du camion regarde Pépin, la porte claque",
+  "persos": "mamie",
+  "decor": "rue_nuit",
+  "cadrage": "gros plan à travers la grille",
+  "camera": "fixe",
+  "action": "elle sourit malgré tout",
+  "emotion": "amour, adieu",
+  "dialogue": "MAMIE : Sois sage, mon pépin.",
+  "sfx": "porte métallique qui claque",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Mamie derrière la grille du camion regarde Pépin, la porte claque (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Mamie Reinette: elderly woman with a wrinkled golden russet apple head covered in brown age spots, kind tired eyes, round thin glasses, knitted green shawl, beige cardigan, wears a small golden seed pendant. Mood: amour, adieu.",
+  "prompt_video": "fixe; elle sourit malgré tout; expression: amour, adieu; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/mamie.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 25,
+  "duree": 3,
+  "visuel": "Pépin se libère et court derrière le camion, feux arrière rouges",
+  "persos": "pepin",
+  "decor": "rue_nuit",
+  "cadrage": "travelling suiveur bas",
+  "camera": "caméra qui court",
+  "action": "éclaboussures des flaques",
+  "emotion": "rage",
+  "dialogue": "",
+  "sfx": "pas, pluie, moteur",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. travelling suiveur bas. Scene: Pépin se libère et court derrière le camion, feux arrière rouges (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: rage.",
+  "prompt_video": "caméra qui court; éclaboussures des flaques; expression: rage; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 26,
+  "duree": 2.5,
+  "visuel": "Pépin glisse et tombe dans une flaque, le camion s'éloigne",
+  "persos": "pepin",
+  "decor": "rue_nuit",
+  "cadrage": "plan large au ras du sol",
+  "camera": "fixe",
+  "action": "il reste à genoux",
+  "emotion": "impuissance",
+  "dialogue": "",
+  "sfx": "chute, eau",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. wide shot. Scene: Pépin glisse et tombe dans une flaque, le camion s'éloigne (FR). Setting: same narrow street at night in heavy rain, wet cobblestones reflecting orange street lamps, puddles. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: impuissance.",
+  "prompt_video": "fixe; il reste à genoux; expression: impuissance; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_rue_nuit.png"
+  ]
+ },
+ {
+  "n": 27,
+  "duree": 3.5,
+  "visuel": "Au loin, la Compoterie sur la colline, le camion entre, Pépin de dos au premier plan",
+  "persos": "pepin",
+  "decor": "colline",
+  "cadrage": "plan très large",
+  "camera": "grue qui monte lentement",
+  "action": "il se relève",
+  "emotion": "détermination",
+  "dialogue": "PÉPIN (off) : Personne n'est jamais revenu de la Compoterie.",
+  "sfx": "tonnerre, bourdonnement d'usine",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme wide shot. Scene: Au loin, la Compoterie sur la colline, le camion entre, Pépin de dos au premier plan (FR). Setting: dark hill at night with a giant industrial factory, tall smokestacks, red neon sign COMPOTERIE MUNICIPALE, chain-link fence. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: détermination.",
+  "prompt_video": "grue qui monte lentement; il se relève; expression: détermination; 3.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_colline.png"
+  ]
+ },
+ {
+  "n": 28,
+  "duree": 3,
+  "visuel": "Pépin se faufile dans une grosse canalisation sous le grillage",
+  "persos": "pepin",
+  "decor": "colline",
+  "cadrage": "plan moyen",
+  "camera": "fixe, lampe torche",
+  "action": "il rampe",
+  "emotion": "courage",
+  "dialogue": "",
+  "sfx": "métal, eau qui goutte",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: Pépin se faufile dans une grosse canalisation sous le grillage (FR). Setting: dark hill at night with a giant industrial factory, tall smokestacks, red neon sign COMPOTERIE MUNICIPALE, chain-link fence. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: courage.",
+  "prompt_video": "fixe, lampe torche; il rampe; expression: courage; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_colline.png"
+  ]
+ },
+ {
+  "n": 29,
+  "duree": 3.5,
+  "visuel": "Immense hall industriel, Pépin minuscule sur une passerelle",
+  "persos": "pepin",
+  "decor": "usine",
+  "cadrage": "plan très large",
+  "camera": "grue qui recule",
+  "action": "il découvre le hall",
+  "emotion": "vertige",
+  "dialogue": "",
+  "sfx": "machines, vapeur",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme wide shot. Scene: Immense hall industriel, Pépin minuscule sur une passerelle (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: vertige.",
+  "prompt_video": "grue qui recule; il découvre le hall; expression: vertige; 3.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 30,
+  "duree": 2.5,
+  "visuel": "Une caisse sur le tapis, le châle vert de Mamie dépasse",
+  "persos": "",
+  "decor": "usine",
+  "cadrage": "gros plan",
+  "camera": "rack focus",
+  "action": "la caisse avance vers le broyeur",
+  "emotion": "horreur",
+  "dialogue": "",
+  "sfx": "tapis roulant",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Une caisse sur le tapis, le châle vert de Mamie dépasse (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: none. Mood: horreur.",
+  "prompt_video": "rack focus; la caisse avance vers le broyeur; expression: horreur; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 31,
+  "duree": 2.5,
+  "visuel": "Pépin hurle",
+  "persos": "pepin",
+  "decor": "usine",
+  "cadrage": "gros plan",
+  "camera": "léger tremblé",
+  "action": "il tend la main",
+  "emotion": "horreur",
+  "dialogue": "PÉPIN : NON !",
+  "sfx": "cri qui résonne",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Pépin hurle (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: horreur.",
+  "prompt_video": "léger tremblé; il tend la main; expression: horreur; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 32,
+  "duree": 3,
+  "visuel": "La caisse bascule dans le broyeur, gerbe de jus",
+  "persos": "",
+  "decor": "usine",
+  "cadrage": "plan moyen",
+  "camera": "ralenti",
+  "action": "le broyeur écrase",
+  "emotion": "choc",
+  "dialogue": "",
+  "sfx": "broyeur, puis silence total",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. medium shot. Scene: La caisse bascule dans le broyeur, gerbe de jus (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: none. Mood: choc.",
+  "prompt_video": "ralenti; le broyeur écrase; expression: choc; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 33,
+  "duree": 2.5,
+  "visuel": "Pépin à genoux sur la passerelle, lumières orange qui pulsent",
+  "persos": "pepin",
+  "decor": "usine",
+  "cadrage": "plan large",
+  "camera": "fixe",
+  "action": "il s'effondre",
+  "emotion": "effondrement",
+  "dialogue": "",
+  "sfx": "musique triste, une note",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. wide shot. Scene: Pépin à genoux sur la passerelle, lumières orange qui pulsent (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: effondrement.",
+  "prompt_video": "fixe; il s'effondre; expression: effondrement; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 34,
+  "duree": 2.5,
+  "visuel": "Une énorme main verte se pose sur son épaule",
+  "persos": "papa,pepin",
+  "decor": "usine",
+  "cadrage": "gros plan sur l'épaule",
+  "camera": "fixe",
+  "action": "la main se pose",
+  "emotion": "surprise",
+  "dialogue": "",
+  "sfx": "respiration",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. close-up. Scene: Une énorme main verte se pose sur son épaule (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Papa (Gaston): big muscular man with a green Granny Smith apple head, beard of green moss, scar on cheek, oil-stained blue factory overalls, wears the same small golden seed pendant; Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: surprise.",
+  "prompt_video": "fixe; la main se pose; expression: surprise; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/papa.png",
+   "refs/pepin.png",
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 35,
+  "duree": 3,
+  "visuel": "Un grand homme pomme verte à barbe de mousse, même pendentif graine au cou",
+  "persos": "papa",
+  "decor": "usine",
+  "cadrage": "contre-plongée",
+  "camera": "push-in lent",
+  "action": "il s'accroupit",
+  "emotion": "émotion retenue",
+  "dialogue": "PAPA : Pépin ?",
+  "sfx": "musique suspendue",
+  "transition": "coupe",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. low angle. Scene: Un grand homme pomme verte à barbe de mousse, même pendentif graine au cou (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Papa (Gaston): big muscular man with a green Granny Smith apple head, beard of green moss, scar on cheek, oil-stained blue factory overalls, wears the same small golden seed pendant. Mood: émotion retenue.",
+  "prompt_video": "push-in lent; il s'accroupit; expression: émotion retenue; 3s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/papa.png",
+   "refs/decor_usine.png"
+  ]
+ },
+ {
+  "n": 36,
+  "duree": 2.5,
+  "visuel": "Pépin lève les yeux, sidéré",
+  "persos": "pepin",
+  "decor": "usine",
+  "cadrage": "très gros plan",
+  "camera": "fixe",
+  "action": "larme qui coule",
+  "emotion": "stupéfaction",
+  "dialogue": "PÉPIN : …Papa ?",
+  "sfx": "coup sourd, noir",
+  "transition": "noir + texte Partie 2",
+  "prompt_image": "high-end 3D animated feature film still, stylized characters with anthropomorphic fruit heads on human bodies, ultra detailed textures (skin pores, fabric weave, wet surfaces), subsurface scattering, cinematic lighting, volumetric light, shallow depth of field, rich colour grading, 9:16 vertical composition, no text, no watermark. extreme close-up. Scene: Pépin lève les yeux, sidéré (FR). Setting: colossal industrial hall, endless conveyor belts carrying wooden crates, giant steel crusher spraying juice, steam, orange warning lights, metal catwalks. Characters: Pépin: 11-year-old boy with a glossy red apple head, small brown stem and one green leaf on top, big expressive brown eyes, golden freckles, worn mustard-yellow hoodie, blue jeans, red sneakers, small grey backpack. Mood: stupéfaction.",
+  "prompt_video": "fixe; larme qui coule; expression: stupéfaction; 2.5s, smooth natural motion, keep character design identical to the reference image.",
+  "refs": [
+   "refs/pepin.png",
+   "refs/decor_usine.png"
+  ]
+ }
+]
