@@ -1,70 +1,49 @@
 {
  "id": "sam",
  "nom": "Sam",
- "role": "héros principal, le fonceur souriant, rival et meilleur ami de Léo (couleur orange)",
+ "role": "héros principal, sweat NOIR à couronne blanche (bible graphique 20/12)",
  "heros": true,
  "haut": [
-  255,
-  105,
-  0
+  28,
+  28,
+  32
  ],
  "bas": [
-  40,
-  60,
-  110
+  35,
+  35,
+  40
  ],
  "cheveux": [
-  25,
-  20,
-  20
+  95,
+  55,
+  28
  ],
  "peau": [
-  200,
-  150,
-  110
+  245,
+  205,
+  150
  ],
- "coiffure": "court",
- "accessoires": [
-  {
-   "type": "casquette",
-   "couleur": [
-    255,
-    105,
-    0
-   ],
-   "logo": [
-    250,
-    250,
-    250
-   ]
-  }
- ],
+ "coiffure": "bataille",
  "voix": "TX3LPaxmHKxFdv7VOQHJ",
  "chaussures": [
-  200,
-  30,
-  35
+  245,
+  245,
+  245
  ],
+ "tete": "cube",
+ "brosses": true,
+ "accessoires": [],
  "details": {
-  "bande": [
-   250,
-   250,
-   250
-  ],
-  "ceinture": [
-   25,
-   25,
-   30
-  ],
-  "semelle": [
+  "sweat": true,
+  "embleme": [
    245,
    245,
    245
   ],
-  "poches": [
-   30,
-   45,
-   90
+  "semelle": [
+   200,
+   200,
+   205
   ]
  }
 }

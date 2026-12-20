@@ -1,5 +1,5 @@
 # Primitives Blender + personnage cubique (style « avatar en blocs », sans aucun élément officiel Roblox).
-import bpy, math
+import bpy, random, math
 from mathutils import Matrix
 
 MATS = {}
@@ -109,6 +109,21 @@ class Perso:
             for x in (-0.24, 0.24):
                 box((x, -0.005, 1.36), (0.24, 0.38, 0.84), mV, 0.03, self.body)
             box((0, 0.02, 1.79), (0.6, 0.36, 0.08), mV, 0.03, self.body)
+        if D.get("sweat"):  # sweat à capuche : capuche, cordons, poche ventrale, emblème couronne
+            mSw = mat(n + "sweatp", [max(0, c - 25) for c in f["haut"]], 0.85)
+            box((0, 0.22, 1.86), (0.62, 0.2, 0.22), mS, 0.08, self.body)          # capuche repliée
+            box((0, 0.0, 1.8), (0.5, 0.38, 0.1), mS, 0.05, self.body)             # col
+            blanc = mat("blanc" + n, (245, 245, 245), 0.5)
+            for x in (-0.08, 0.08):
+                box((x, -0.19, 1.62), (0.025, 0.02, 0.26), blanc, 0, self.body)
+                box((x, -0.19, 1.48), (0.04, 0.03, 0.04), mat("embout", (230, 230, 230), 0.3, metal=0.5), 0.005, self.body)
+            box((0, -0.185, 1.12), (0.44, 0.02, 0.2), mSw, 0.02, self.body)       # poche kangourou
+            box((0, 0, 0.98), (0.72, 0.38, 0.08), mSw, 0.02, self.body)           # bas côtelé
+            e = D.get("embleme", (245, 245, 245)); mE2 = mat(n + "emb", e, 0.5)
+            cx, cz = 0.22, 1.55
+            box((cx, -0.19, cz), (0.13, 0.015, 0.04), mE2, 0, self.body)
+            for dx, hgt in ((-0.05, 0.07), (0.0, 0.09), (0.05, 0.07)):
+                box((cx + dx, -0.19, cz + 0.02 + hgt / 2), (0.035, 0.015, hgt), mE2, 0, self.body, rot=(0, 0.0, 0))
         if D.get("bande"):  # bande horizontale sur le t-shirt
             box((0, 0, 1.42), (0.71, 0.37, 0.1), mat(n + "bande", D["bande"], 0.6), 0.01, self.body)
         if D.get("poches"):
@@ -122,8 +137,12 @@ class Perso:
         self.armR = empty((0.47, 0, 1.7), self.body); box((0.47, 0, 1.35), (0.24, 0.3, 0.74), mA, 0.03, self.armR)
         box((0.47, 0, 0.95), (0.22, 0.26, 0.14), mK, 0.03, self.armR)
         self.head = empty((0, 0, 1.78), self.body, "head")
-        hd = cyl((0, 0, 2.06), 0.32, 0.52, mK, self.head, v=32)
-        bv = hd.modifiers.new("bv", "BEVEL"); bv.width = 0.12; bv.segments = 5; bv.limit_method = 'NONE'
+        if f.get("tete") == "cube":  # tête cubique (bible graphique Léo & Sam)
+            hd = box((0, 0, 2.08), (0.64, 0.6, 0.58), mK, 0, self.head)
+            bv = hd.modifiers.new("bv", "BEVEL"); bv.width = 0.07; bv.segments = 4; bv.limit_method = 'NONE'
+        else:
+            hd = cyl((0, 0, 2.06), 0.32, 0.52, mK, self.head, v=32)
+            bv = hd.modifiers.new("bv", "BEVEL"); bv.width = 0.12; bv.segments = 5; bv.limit_method = 'NONE'
         bpy.ops.object.shade_smooth()
         self._coiffure(f.get("coiffure", "court"), mH)
         mE = mat("eye", (15, 15, 20), 0.25)
@@ -138,6 +157,13 @@ class Perso:
         for k, x in enumerate((-0.045, 0.045)):
             e = empty((x, -0.33, 1.95), self.head)
             box((x + (-0.04 if k == 0 else 0.04), -0.33, 1.95), (0.08, 0.02, 0.03), mM, 0, e); self.corners.append(e)
+        self.grin = empty((0, -0.33, 1.96), self.head)  # grand sourire ouvert (joie, rire)
+        box((0, -0.33, 1.96), (0.2, 0.02, 0.1), mat("grin", (60, 15, 25), 0.5), 0.01, self.grin)
+        box((0, -0.335, 1.995), (0.17, 0.02, 0.025), mat("dents", (250, 250, 250), 0.4), 0, self.grin)
+        box((0, -0.335, 1.93), (0.11, 0.02, 0.035), mat("langue", (235, 95, 100), 0.5), 0.01, self.grin)
+        self.grin.scale = (1, 1, 0.01)
+        if f.get("brosses"):  # sourcils épais
+            for b in self.brows: b.scale = (1.3, 1, 1.8)
         self.acc = [self._accessoire(a) for a in f.get("accessoires", [])]
         self.root.scale = (t, t, t)
 
@@ -153,12 +179,34 @@ class Perso:
         if c == "pique":
             for k in range(5):
                 box((-0.24 + k * 0.12, 0.0, 2.42), (0.1, 0.3, 0.2), m, 0.02, h, rot=(0.3, 0, 0))
+        if c == "bataille":  # cheveux bruns en bataille : calotte + mèches inclinées
+            rr = random.Random(self.f["id"])
+            box((0, 0.03, 2.36), (0.68, 0.66, 0.12), m, 0.04, h)
+            box((0, 0.28, 2.15), (0.68, 0.12, 0.42), m, 0.03, h)
+            for k in range(22):
+                a = rr.uniform(0, 2 * math.pi); r = rr.uniform(0.05, 0.3)
+                x, y = r * math.cos(a), r * math.sin(a) * 0.9
+                box((x, y, 2.4 + rr.uniform(0, 0.04)), (rr.uniform(0.12, 0.2), rr.uniform(0.1, 0.18), rr.uniform(0.08, 0.14)), m, 0.02, h,
+                    rot=(rr.uniform(-0.6, 0.6), rr.uniform(-0.6, 0.6), rr.uniform(0, 3)))
+            for k in range(7):  # frange sur le front
+                x = -0.27 + k * 0.09
+                box((x, -0.28, 2.31 - rr.uniform(0, 0.05)), (0.11, 0.1, 0.16), m, 0.02, h, rot=(0.3, rr.uniform(-0.4, 0.4), rr.uniform(-0.3, 0.3)))
+            for sx in (-1, 1):  # côtés
+                for k in range(3):
+                    box((sx * 0.33, -0.12 + k * 0.15, 2.22), (0.08, 0.14, 0.22), m, 0.02, h, rot=(0, sx * 0.2, rr.uniform(-0.3, 0.3)))
+            return
         if c == "court":  # coque arrière qui épouse la tête (pas de panneau plat)
             cyl((0, 0.06, 2.13), 0.335, 0.34, m, h, v=32)
 
     def _accessoire(self, a):
         h, n = self.head, self.f["id"]
         col = a.get("couleur", (30, 30, 35)); m = mat(n + a["type"], col, 0.5)
+        if a["type"] == "bonnet_noel":  # réservé aux scènes de Noël
+            rouge = mat("bonnetr", (210, 20, 30), 0.8); blanc = mat("bonnetb", (250, 250, 250), 0.95)
+            box((0, 0, 2.42), (0.72, 0.68, 0.14), blanc, 0.06, h)
+            box((0, 0.02, 2.6), (0.6, 0.56, 0.26), rouge, 0.08, h)
+            box((0.12, 0.08, 2.78), (0.36, 0.34, 0.2), rouge, 0.06, h, rot=(0, 0.5, 0))
+            return sphere((0.32, 0.1, 2.8), 0.1, blanc, h, 12)
         if a["type"] == "casquette":
             box((0, 0, 2.38), (0.68, 0.66, 0.14), m, 0.04, h)
             if a.get("logo"): box((0, -0.335, 2.38), (0.16, 0.01, 0.09), mat(n + "clogo", a["logo"], 0.5), 0, h)
@@ -192,10 +240,12 @@ class Perso:
         self.armR.rotation_euler = (sw - up - wave, 0.3 * max(0, bras), 0)
         self.head.rotation_euler = (-0.4 * regarde, 0, math.sin(t * 2.3) * 0.05)
         open_ = max(mo, parle)
-        self.mouth.scale = (1.0, 1, 0.6 + open_ * 3.0)
+        g = sm >= 0.9  # joie / rire : grand sourire
+        self.grin.scale = (1, 1, (0.75 + 0.5 * open_) if g else 0.01)
+        self.mouth.scale = (1.0, 1, 0.01 if g else 0.6 + open_ * 3.0)
         for k, c in enumerate(self.corners):
             c.rotation_euler = (0, (0.5 if k == 0 else -0.5) * sm, 0)
-            c.scale = (1, 1, 1 if open_ < 0.3 else 0.01)
+            c.scale = (1, 1, 1 if open_ < 0.3 and not g else 0.01)
         for k, b in enumerate(self.brows):
             b.rotation_euler = (0, (0.4 if k == 0 else -0.4) * br, 0)
         for e in self.eyes:

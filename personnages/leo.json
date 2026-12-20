@@ -1,56 +1,49 @@
 {
  "id": "leo",
  "nom": "Léo",
- "role": "héros principal, le prudent qui doute, souvent malchanceux (couleur grise)",
+ "role": "héros principal, sweat ROUGE à couronne blanche (bible graphique 20/12)",
  "heros": true,
  "haut": [
-  130,
-  135,
-  145
+  215,
+  18,
+  28
  ],
  "bas": [
-  50,
-  55,
-  70
+  35,
+  35,
+  40
  ],
  "cheveux": [
-  70,
-  50,
-  35
+  95,
+  55,
+  28
  ],
  "peau": [
-  240,
-  200,
-  160
+  245,
+  205,
+  150
  ],
- "coiffure": "court",
- "accessoires": [],
+ "coiffure": "bataille",
  "voix": "bIHbv24MWmeRgasZH58o",
  "chaussures": [
-  40,
-  50,
-  80
+  245,
+  245,
+  245
  ],
+ "tete": "cube",
+ "brosses": true,
+ "accessoires": [],
  "details": {
-  "veste": [
-   75,
-   80,
-   92
-  ],
-  "ceinture": [
-   90,
-   60,
-   35
-  ],
-  "semelle": [
+  "sweat": true,
+  "embleme": [
    245,
    245,
    245
   ],
-  "poches": [
-   45,
-   50,
-   62
+  "semelle": [
+   200,
+   200,
+   205
   ]
  }
 }

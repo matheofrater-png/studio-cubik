@@ -5,7 +5,7 @@ Les fichiers `scenarios/test_*.json` ne lancent rien.
 
 ```json
 {"id": "2026-12-21_copie", "titre": "…", "decor": "ecole|ville|maison|mystere",
- "personnages": ["nox", "lila", "grimm"], "musique": "fichier dans assets/musique (facultatif)",
+ "personnages": ["leo", "sam", "nox"], "tenues": {"leo": [{"type": "bonnet_noel"}]} (facultatif, Noël seulement), "musique": "fichier dans assets/musique (facultatif)",
  "plans": [
   {"perso": "grimm", "texte": "réplique (ou vide)", "cam": "gros:grimm | contre:sam | moyen:leo,sam | large | plongee",
    "ecran": "ACCROCHE 6 MOTS MAX (plan 1 obligatoire)", "sfx": "whoosh|boom|drop|pop|tick|notif|reveal|sting",
@@ -30,7 +30,7 @@ Les fichiers `scenarios/test_*.json` ne lancent rien.
 6. Légende : curiosité + 2-3 mots recherchés ; 5 hashtags max, de niche, jamais #fyp #pourtoi #viral. Label « contenu généré par IA ».
 
 ## Personnages (décision du 20/12)
-Héros principaux : Léo (gris, prudent, malchanceux) et Sam (orange, fonceur, souriant), présents dans chaque histoire,
+Héros principaux : Léo (sweat rouge, prudent) et Sam (sweat noir, fonceur), voir BIBLE_GRAPHIQUE.md, présents dans chaque histoire,
 contraste visible dès la 1re image. Secondaires récurrents : Nox, Lila, Bobby, Mme Grimm. Thèmes : issus de la veille tendances.
 
 ## Règles éditoriales (Matheo, 20/12)

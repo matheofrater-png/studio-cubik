@@ -13,14 +13,14 @@ def main(pid, out):
     sc = bpy.context.scene
     w = bpy.data.worlds.new("w"); sc.world = w; w.node_tree.nodes["Background"].inputs[0].default_value = (0.8, 0.8, 0.82, 1)
     fiche = json.load(open(os.path.join(RACINE, "personnages", pid + ".json")))
-    p = Perso(fiche); h = 2.3 * p.t
+    p = Perso(fiche); h = 2.75 * p.t
     for loc, e in (((-3, -4, 5), 450), ((3, -3, 3), 180), ((0, 4, 4), 300)):
         bpy.ops.object.light_add(type='AREA', location=loc); L = bpy.context.object; L.data.energy = e; L.data.size = 3
         L.rotation_euler = ((-1) * __import__("mathutils").Vector(loc) + __import__("mathutils").Vector((0, 0, 1))).to_track_quat('-Z', 'Y').to_euler()
     bpy.ops.object.camera_add(location=(0, -9, h / 2), rotation=(math.pi / 2, 0, 0)); cam = bpy.context.object
     cam.data.type = 'ORTHO'; cam.data.ortho_scale = h * 1.15; sc.camera = cam
     sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 32; sc.cycles.use_denoising = True
-    sc.view_settings.view_transform = "AgX"
+    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
     sc.render.resolution_x, sc.render.resolution_y = 600, 900
     tmp = "/tmp/planche_" + pid; os.makedirs(tmp, exist_ok=True); imgs = []
     for nom, deg in VUES:

@@ -99,7 +99,11 @@ def construire(scn):
         n = scn["noel"] if isinstance(scn["noel"], dict) else {}
         decors.noel(*n.get("sapin", (-5.0, 3.5)), cadeau=tuple(n.get("cadeau", (-3.6, 2.6))))
         c = n.get("cadeau", (-3.6, 2.6)); pl["sapin"] = (c[0] + 1.0, c[1] - 1.0)
-    persos = {a: Perso(json.load(open(os.path.join(RACINE, "personnages", a + ".json")))) for a in scn["personnages"]}
+    def fiche(a):  # fiche fixe du personnage + tenue de scène éventuelle (ex. bonnet de Noël), jamais d'autre changement
+        f = json.load(open(os.path.join(RACINE, "personnages", a + ".json")))
+        f["accessoires"] = f.get("accessoires", []) + scn.get("tenues", {}).get(a, [])
+        return f
+    persos = {a: Perso(fiche(a)) for a in scn["personnages"]}
     bpy.ops.object.camera_add(); cam = bpy.context.object; cam.data.lens = 26
     bpy.ops.object.light_add(type='AREA'); r = bpy.context.object; r.name = "rim"
     r.data.energy = 350; r.data.size = 1.5; r.data.color = (1.0, 0.85, 0.7)

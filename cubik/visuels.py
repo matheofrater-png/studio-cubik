@@ -15,7 +15,7 @@ def scene(w, h, cam_loc, cible, lens, out):
     bg.inputs[0].default_value = (0, 0, 0, 1); bg.inputs[1].default_value = 0
     sc.render.film_transparent = True
     P = {k: Perso(json.load(open(os.path.join(RACINE, "personnages", k + ".json")))) for k in ("leo", "sam")}
-    P["leo"].pose(-0.55, 0, yaw=0.25, emotion="triste"); P["sam"].pose(0.55, 0, yaw=-0.25, emotion="joie", bras=0.0)
+    P["leo"].pose(-0.55, 0, yaw=0.25, emotion="joie"); P["sam"].pose(0.55, 0, yaw=-0.25, emotion="malin")
     for loc, e, col in (((-3, -4, 4), 500, (0.8, 0.85, 1)), ((3, -4, 4), 600, (1, 0.9, 0.8)), ((0, 3, 4), 700, (1, 1, 1))):
         bpy.ops.object.light_add(type='AREA', location=loc); L = bpy.context.object
         L.data.energy = e; L.data.size = 3; L.data.color = col
@@ -23,16 +23,16 @@ def scene(w, h, cam_loc, cible, lens, out):
     bpy.ops.object.camera_add(location=cam_loc); cam = bpy.context.object; cam.data.lens = lens; sc.camera = cam
     cam.rotation_euler = (Vector(cible) - Vector(cam_loc)).to_track_quat('-Z', 'Y').to_euler()
     sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 64; sc.cycles.use_denoising = True
-    sc.view_settings.view_transform = "AgX"; sc.render.resolution_x, sc.render.resolution_y = w, h
+    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"; sc.render.resolution_x, sc.render.resolution_y = w, h
     sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGBA"
     sc.render.filepath = out; bpy.ops.render.render(write_still=True)
     return Image.open(out).convert("RGBA")
 
 
 def fond(w, h):
-    """Moitié gauche grise, moitié droite orange, coupure en diagonale."""
-    im = Image.new("RGB", (w, h), (120, 125, 135)); d = ImageDraw.Draw(im)
-    d.polygon([(w * 0.56, 0), (w, 0), (w, h), (w * 0.44, h)], fill=(255, 120, 20))
+    """Gauche bleu nuit (fait ressortir le rouge de Léo), droite doré (fait ressortir le noir de Sam), coupure en diagonale."""
+    im = Image.new("RGB", (w, h), (28, 40, 95)); d = ImageDraw.Draw(im)
+    d.polygon([(w * 0.56, 0), (w, 0), (w, h), (w * 0.44, h)], fill=(240, 150, 40))
     return im
 
 
