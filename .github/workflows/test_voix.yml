@@ -1,0 +1,14 @@
+name: Tester les voix
+on: workflow_dispatch
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && pip install -q numpy
+      - env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          python3 -m cubik.audio scenarios/test_voix.json rendus/test_voix
+          python3 -c "import json;d=json.load(open('rendus/test_voix/timing.json'));print(d['mode'],d.get('credits_utilises'),d.get('erreurs'))"
+      - uses: actions/upload-artifact@v4
+        with: {name: test_voix, path: rendus/test_voix, retention-days: 7}

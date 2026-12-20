@@ -1,0 +1,52 @@
+{
+ "id": "test_voix",
+ "titre": "Test des voix",
+ "decor": "ecole",
+ "personnages": [
+  "leo",
+  "sam",
+  "nox",
+  "lila",
+  "bobby",
+  "grimm"
+ ],
+ "accroche": "TEST",
+ "hashtags": [],
+ "plans": [
+  {
+   "perso": "narrateur",
+   "texte": "Ce matin-là, personne ne savait que tout allait changer.",
+   "cam": "large"
+  },
+  {
+   "perso": "leo",
+   "texte": "Attends, Sam… t'es sûr que c'est une bonne idée ?",
+   "cam": "large"
+  },
+  {
+   "perso": "sam",
+   "texte": "Évidemment ! Fais-moi confiance, ça va être génial !",
+   "cam": "large"
+  },
+  {
+   "perso": "nox",
+   "texte": "Hé hé… j'ai un plan. Un plan parfait.",
+   "cam": "large"
+  },
+  {
+   "perso": "lila",
+   "texte": "Vous trois, vous allez encore nous attirer des ennuis.",
+   "cam": "large"
+  },
+  {
+   "perso": "bobby",
+   "texte": "Oups… c'est moi qui ai cassé ça ?",
+   "cam": "large"
+  },
+  {
+   "perso": "grimm",
+   "texte": "Silence ! Tout le monde à sa place. Maintenant.",
+   "cam": "large"
+  }
+ ]
+}
