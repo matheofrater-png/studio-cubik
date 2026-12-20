@@ -135,8 +135,8 @@ class Perso:
         if c == "pique":
             for k in range(5):
                 box((-0.24 + k * 0.12, 0.0, 2.42), (0.1, 0.3, 0.2), m, 0.02, h, rot=(0.3, 0, 0))
-        if c == "court":
-            box((0, 0.2, 2.12), (0.6, 0.18, 0.32), m, 0.05, h)
+        if c == "court":  # coque arrière qui épouse la tête (pas de panneau plat)
+            cyl((0, 0.06, 2.13), 0.335, 0.34, m, h, v=32)
 
     def _accessoire(self, a):
         h, n = self.head, self.f["id"]

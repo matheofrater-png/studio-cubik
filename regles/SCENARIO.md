@@ -7,7 +7,7 @@ Les fichiers `scenarios/test_*.json` ne lancent rien.
 {"id": "2026-12-21_copie", "titre": "…", "decor": "ecole|ville|maison|mystere",
  "personnages": ["nox", "lila", "grimm"], "musique": "fichier dans assets/musique (facultatif)",
  "plans": [
-  {"perso": "grimm", "texte": "réplique (ou vide)", "cam": "gros:grimm | moyen:nox,lila | large | plongee",
+  {"perso": "grimm", "texte": "réplique (ou vide)", "cam": "gros:grimm | contre:sam | moyen:leo,sam | large | plongee",
    "ecran": "ACCROCHE 6 MOTS MAX (plan 1 obligatoire)", "sfx": "whoosh|boom|drop|pop|tick|notif|reveal|sting",
    "duree": 2.0,
    "acteurs": {"nox": {"place": "rang1" | [x, y], "vers": "tableau", "emotion": "neutre|joie|rire|triste|colere|peur|surpris|malin",

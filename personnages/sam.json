@@ -4,9 +4,9 @@
  "role": "héros principal, le fonceur souriant, rival et meilleur ami de Léo (couleur orange)",
  "heros": true,
  "haut": [
-  245,
-  130,
-  30
+  255,
+  105,
+  0
  ],
  "bas": [
   40,
@@ -23,14 +23,14 @@
   150,
   110
  ],
- "coiffure": "pique",
+ "coiffure": "court",
  "accessoires": [
   {
    "type": "casquette",
    "couleur": [
-    245,
-    130,
-    30
+    255,
+    105,
+    0
    ]
   }
  ],

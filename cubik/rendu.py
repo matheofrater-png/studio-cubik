@@ -55,18 +55,28 @@ def camera(cam, preset, acteurs, persos, u):
     c = sum(pts, Vector((0, 0, 0))) / max(1, len(pts))
     span = max([(p - c).length for p in pts] + [0.5])
     push = 1 - 0.08 * u
-    if kind == "gros":
-        tz = 2.05 * (persos[noms[0]].t if noms and noms[0] in persos else 1.0)
-        dist, h, z = 1.9 * push, tz + 0.05, tz - 0.05
+    tz = 2.05 * (persos[noms[0]].t if noms and noms[0] in persos else 1.0)
+    dx = 0.0
+    if kind == "gros":  # gros plan visage, objectif long, fond flou
+        lens, f, dist, h, z, dx = 50, 2.0, 3.0 * push, tz + 0.05, tz - 0.08, 0.35
+    elif kind == "contre":  # contre-plongée héroïque
+        lens, f, dist, h, z = 30, 2.8, 2.6 * push, 0.7, tz - 0.3
     elif kind == "moyen":
-        dist, h, z = (3.6 + span * 1.6) * push, 1.9, 1.5
+        lens, f, dist, h, z, dx = 35, 3.5, (4.4 + span * 2.0) * push, 1.35, 1.25, 0.3
     elif kind == "plongee":
-        dist, h, z = 6.5 * push, 6.0, 1.0
+        lens, f, dist, h, z = 28, 8.0, 6.5 * push, 6.0, 1.0
     else:  # large
-        dist, h, z = (6.5 + span * 1.5) * push, 2.6, 1.3
-    cam.location = (c.x, c.y - dist, h)
-    d = Vector((c.x, c.y, z)) - cam.location
+        lens, f, dist, h, z = 26, 6.0, (6.5 + span * 1.5) * push, 2.6, 1.3
+    cam.data.lens = lens
+    cam.location = (c.x + dx, c.y - dist, h)
+    cible_v = Vector((c.x, c.y, z)); d = cible_v - cam.location
     cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+    cam.data.dof.use_dof = True; cam.data.dof.focus_distance = d.length; cam.data.dof.aperture_fstop = f
+    cam.data.clip_start = max(0.1, d.length - (1.6 if kind != "moyen" else 2.2)) if kind in ("gros", "contre", "moyen") else 0.1  # pas de meuble devant
+    rim = bpy.data.objects.get("rim")
+    if rim:  # contre-jour qui détache les personnages du fond
+        rim.location = (c.x - 1.0, c.y + 2.2, 3.2)
+        rim.rotation_euler = (Vector((c.x, c.y, 1.2)) - rim.location).to_track_quat('-Z', 'Y').to_euler()
 
 
 def construire(scn):
@@ -74,6 +84,8 @@ def construire(scn):
     pl = decors.DECORS[scn["decor"]]()
     persos = {a: Perso(json.load(open(os.path.join(RACINE, "personnages", a + ".json")))) for a in scn["personnages"]}
     bpy.ops.object.camera_add(); cam = bpy.context.object; cam.data.lens = 26
+    bpy.ops.object.light_add(type='AREA'); r = bpy.context.object; r.name = "rim"
+    r.data.energy = 350; r.data.size = 1.5; r.data.color = (1.0, 0.85, 0.7)
     sc = bpy.context.scene; sc.camera = cam
     return pl, persos, cam, sc
 
@@ -87,6 +99,9 @@ def regler(sc, apercu):
     w = 270 if apercu else int(os.environ.get("W", 540))
     sc.render.resolution_x, sc.render.resolution_y = w, w * 16 // 9
     sc.render.image_settings.file_format = "PNG"
+    sc.view_settings.view_transform = "AgX"
+    try: sc.view_settings.look = "AgX - Medium High Contrast"
+    except TypeError: pass
 
 
 def poser(scn, tim, et, persos, cam, f):
