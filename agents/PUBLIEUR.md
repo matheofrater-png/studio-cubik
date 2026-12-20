@@ -6,3 +6,6 @@
    puis passe le statut à « Publiée ».
 3. Erreurs (statut « erreur » ou qc.ok = false) : les lister au tableau de bord, relancer une fois si c'est une coupure.
 4. Un seul message à Matheo, seulement s'il y a quelque chose à valider ou une erreur. Sinon, rien.
+5. Option Claude in Chrome (si le PC et Chrome de Matheo sont allumés) : pour une vidéo cochée « Validé », ouvrir YouTube Studio
+   et TikTok, importer la vidéo, remplir titre, description et hashtags. Le clic final « Publier » ou « Programmer » reste
+   à Matheo, sauf s'il dit oui dans le fil pour cette vidéo.
