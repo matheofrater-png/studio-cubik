@@ -26,7 +26,7 @@ Architecture validée : doc « Architecture technique : chaîne d'histoires 3D c
 ## Décisions
 - Compte : « Histoires animées », TikTok @histoires.animees.tv (ancien compte principal supprimé, 20/12). Héros : Léo (gris) et Sam (orange). Histoires toujours différentes, en 2 parties (2 vidéos).
 - Pas de Modal ni de Cloudflare. Aucun service qui exige une micro-entreprise ou un statut pro.
-- Rendu : GitHub Actions (CPU, gratuit), PC de Matheo (GTX 1660, EEVEE) en secours. Code : `studio/` puis dépôt GitHub privé `studio-cubik`.
+- Rendu : GitHub Actions (CPU, gratuit), PC de Matheo (GTX 1660, EEVEE) en secours. Code : `studio/` puis dépôt GitHub public `studio-cubik` (public depuis le 20/12 : minutes illimitées ; aucun secret dans le code).
 - ElevenLabs Starter : accès API confirmé le 20/12 (30k crédits/mois, renouvellement le 13 de chaque mois). Voix officielle : `studio/regles/VOIX.md`.
 - Publication : manuelle et gratuite par Matheo (YouTube Studio + TikTok, programmation native), à partir du kit préparé dans le tableau de bord. Metricool gratuit seulement pour les stats (brandId 8849658).
 - Tableau de bord : Google Sheet « studio cubik » (id 1P3tay68OmRv35r4gA3hloMYSLYOQA2jSGqlouWBcRfs). Onglets Résumé, Vidéos (colonne E « Validé par Matheo » = seule autorisation de publier), Erreurs, Stats, Coûts. Paramètres régionaux fr : formules avec « ; ».
