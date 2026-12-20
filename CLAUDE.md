@@ -23,6 +23,7 @@ Histoires immersives en animation 3D cubique inspirée de Roblox (sans nom, logo
 Architecture validée : doc « Architecture technique : chaîne d'histoires 3D cubiques » (https://claude.ai/artifact/3hHPYaXPMvoomQZuS6VAGH).
 
 ## Décisions
+- Compte : « Histoires animées », TikTok @histoires.animees.tv (ancien compte principal supprimé, 20/12). Héros : Léo (gris) et Sam (orange). Histoires toujours différentes, en 2 parties (2 vidéos).
 - Pas de Modal ni de Cloudflare. Aucun service qui exige une micro-entreprise ou un statut pro.
 - Rendu : GitHub Actions (CPU, gratuit), PC de Matheo (GTX 1660, EEVEE) en secours. Code : `studio/` puis dépôt GitHub privé `studio-cubik`.
 - ElevenLabs Starter : accès API confirmé le 20/12 (30k crédits/mois, renouvellement le 13 de chaque mois). Voix officielle : `studio/regles/VOIX.md`.

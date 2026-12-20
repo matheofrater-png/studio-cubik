@@ -53,8 +53,13 @@ def main(out):
     f1, f2 = ImageFont.truetype(FONT, 120), ImageFont.truetype(FONT, 56)
     def txt(x, y, s, f, ancre):
         d.text((x + 5, y + 6), s, font=f, fill=(0, 0, 0, 120), anchor=ancre); d.text((x, y), s, font=f, fill="white", anchor=ancre)
-    txt(880, 690, "LÉO", f1, "rm"); txt(1680, 690, "SAM", f1, "lm")
-    txt(880, 800, "LE PRUDENT", f2, "rm"); txt(1680, 800, "LE FONCEUR", f2, "lm")
+    def fit(s, wmax, t0):  # taille de police qui tient dans la zone sûre
+        t = t0
+        while ImageFont.truetype(FONT, t).getlength(s) > wmax: t -= 2
+        return ImageFont.truetype(FONT, t)
+    fa = fit("HISTOIRES", 380, 140); fb = fit("ANIMÉES", 380, 140); fs = fit("@histoires.animees.tv", 380, 50)
+    txt(900, 680, "HISTOIRES", fa, "rm"); txt(1660, 680, "ANIMÉES", fb, "lm")
+    txt(900, 790, "LÉO & SAM", fs, "rm"); txt(1660, 790, "@histoires.animees.tv", fs, "lm")
     im.convert("RGB").save(os.path.join(out, "banniere_youtube.png"))
     print(out)
 
