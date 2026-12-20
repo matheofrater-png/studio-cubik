@@ -1,5 +1,5 @@
 # Bible graphique officielle Léo & Sam (Matheo, 20/12) — prioritaire sur tout le reste
-Référence : `regles/bible/reference_leo_sam.png` (aussi dans le dossier partagé NOUVEAU_histoires_animees/bible_graphique/).
+Référence : `regles/bible/reference_leo_sam.png` (aussi dans le dossier partagé 1_EN_COURS/bible_graphique/).
 - Léo : 3D cubique, tête cube, cheveux bruns en bataille, visage expressif, SWEAT ROUGE à capuche avec emblème couronne blanc, pantalon noir, baskets blanches.
 - Sam : identique de forme, SWEAT NOIR à capuche avec emblème couronne blanc. Ne jamais intervertir.
 - Fiches fixes : `personnages/leo.json`, `personnages/sam.json`. Un scénario ne peut qu'ajouter une tenue de scène via "tenues"

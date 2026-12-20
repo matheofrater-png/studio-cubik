@@ -16,8 +16,8 @@ Priorité : système performant, fiable, automatisé, consommation minimale, min
 1 000 abonnés YouTube et 10 000 abonnés TikTok d'ici début janvier 2027. Le produit passe après.
 
 ## Fichiers spécialisés
-- Dossier partagé : `NOUVEAU_histoires_animees/` (vidéos, visuels, planches, voix : tout ce qui est nouveau) ; `ARCHIVES_ancien_concept/` (ancien concept 20 ans après, rien supprimé).
-- Audit du 20/12 : `audit/2026-12-20/AUDIT.md` ; sauvegarde des configs : `audit/2026-12-20/sauvegarde_configs/`.
+- Dossier partagé : `1_EN_COURS/` (vidéos, visuels, planches, voix, bible graphique) ; `2_ARCHIVES/` (ancien concept, audit, produits : rien supprimé).
+- Audit du 20/12 : `2_ARCHIVES/audit/2026-12-20/AUDIT.md` (dossier partagé).
 
 ## Nouveau concept validé (20/12)
 Histoires immersives en animation 3D cubique inspirée de Roblox (sans nom, logo ni personnage officiel). Personnages récurrents, univers variés (ville, école, maison, mystère, aventure, rivalité, humour), 9:16, ~30 s, accroche forte, rebondissement, fin marquante. ~1 vidéo/jour TikTok + YouTube Shorts.
