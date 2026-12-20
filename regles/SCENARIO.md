@@ -1,0 +1,30 @@
+# Écrire un scénario (format JSON lu par la chaîne)
+
+Fichier `scenarios/AAAA-MM-JJ_mot-cle.json`. Le pousser sur `main` lance la production (GitHub Actions).
+Les fichiers `scenarios/test_*.json` ne lancent rien.
+
+```json
+{"id": "2026-12-21_copie", "titre": "…", "decor": "ecole|ville|maison|mystere",
+ "personnages": ["nox", "lila", "grimm"], "musique": "fichier dans assets/musique (facultatif)",
+ "plans": [
+  {"perso": "grimm", "texte": "réplique (ou vide)", "cam": "gros:grimm | moyen:nox,lila | large | plongee",
+   "ecran": "ACCROCHE 6 MOTS MAX (plan 1 obligatoire)", "sfx": "whoosh|boom|drop|pop|tick|notif|reveal|sting",
+   "duree": 2.0,
+   "acteurs": {"nox": {"place": "rang1" | [x, y], "vers": "tableau", "emotion": "neutre|joie|rire|triste|colere|peur|surpris|malin",
+                        "geste": "saut|bras|peur", "cache": false}}}],
+ "publication": {"titre_youtube": "…", "legende_tiktok": "…", "hashtags": ["#…", "… 5 max"]},
+ "chaine": {"veille": "…", "espion": "…", "detecteur_tam": "TAM x/3 : …", "stats": "…", "checklist": "ok"}}
+```
+- `duree` seulement pour un plan sans réplique ; sinon la durée vient de la voix.
+- Places par décor : ecole (centre, tableau, prof, rang1, rang2, fond), ville (centre, gauche, droite, trottoir, loin),
+  maison (centre, canape, tv, porte, cuisine), mystere (centre, gauche, droite, chemin, manoir).
+- Personnages : `personnages/*.json` (Nox le malin, Lila la courageuse, Bobby le gaffeur, Mme Grimm l'adulte sévère, narrateur).
+
+## Règles de contenu (percer)
+1. 25 à 35 s, 6 à 10 plans. Plan 1 = la situation la plus forte (état final ou menace), `ecran` de 6 mots max, pas d'intro.
+2. Un rebondissement vers 60-70 %, une fin marquante qui donne envie de revoir ou de commenter (camp à choisir, « partie 2 »).
+3. Répliques courtes (12 mots max), langage d'ado français naturel. Histoires originales : jamais la prémisse exacte d'une vidéo existante.
+4. Rien de dangereux pour des 13-17 ans. Jamais le nom Roblox, un logo, un personnage ou un objet officiel.
+5. Chaîne obligatoire avant d'écrire (règle permanente de Matheo) : veille tendances → espion concurrents → détecteur (note TAM 1-3,
+   garder TAM 3) → leçons du dernier bilan stats → checklist virale (`GUIDE_VIRAL.md`). Résumer chaque étape dans `chaine`.
+6. Légende : curiosité + 2-3 mots recherchés ; 5 hashtags max, de niche, jamais #fyp #pourtoi #viral. Label « contenu généré par IA ».
