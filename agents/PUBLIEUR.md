@@ -9,3 +9,4 @@
 5. Option Claude in Chrome (si le PC et Chrome de Matheo sont allumés) : pour une vidéo cochée « Validé », ouvrir YouTube Studio
    et TikTok, importer la vidéo, remplir titre, description et hashtags. Le clic final « Publier » ou « Programmer » reste
    à Matheo, sauf s'il dit oui dans le fil pour cette vidéo.
+6. Tableau de bord : écrire dans la 1re ligne vide (colonne A vide) avec update_values, jamais append (les cases à cocher vont jusqu'à la ligne 1000). Lien Aperçu : https://github.com/matheofrater-png/studio-cubik/raw/videos/ID/ID.mp4
