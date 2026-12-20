@@ -25,5 +25,32 @@
  ],
  "coiffure": "court",
  "accessoires": [],
- "voix": "a_definir"
+ "voix": "a_definir",
+ "chaussures": [
+  40,
+  50,
+  80
+ ],
+ "details": {
+  "veste": [
+   75,
+   80,
+   92
+  ],
+  "ceinture": [
+   90,
+   60,
+   35
+  ],
+  "semelle": [
+   245,
+   245,
+   245
+  ],
+  "poches": [
+   45,
+   50,
+   62
+  ]
+ }
 }

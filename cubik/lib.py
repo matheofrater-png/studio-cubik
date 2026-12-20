@@ -97,11 +97,29 @@ class Perso:
             box((x, -0.03, 0.06), (0.32, 0.4, 0.13), sh, 0.03, L)
         self.body = empty((0, 0, 0.95), self.root, "body")
         box((0, 0, 1.36), (0.7, 0.36, 0.82), mS, 0.04, self.body)
+        D = f.get("details", {})
+        if D.get("semelle"):  # chaussures bicolores : semelle claire
+            for L, x in ((self.legL, -0.17), (self.legR, 0.17)):
+                box((x, -0.03, 0.015), (0.34, 0.42, 0.04), mat(n + "sem", D["semelle"], 0.6), 0.01, L)
+        if D.get("ceinture"):
+            box((0, 0, 0.97), (0.72, 0.38, 0.07), mat(n + "cein", D["ceinture"], 0.5), 0.01, self.body)
+            box((0, -0.195, 0.97), (0.1, 0.01, 0.06), mat("boucle", (200, 200, 205), 0.3, metal=0.9), 0, self.body)
+        if D.get("veste"):  # veste ouverte : deux pans + col
+            mV = mat(n + "veste", D["veste"], 0.75)
+            for x in (-0.24, 0.24):
+                box((x, -0.005, 1.36), (0.24, 0.38, 0.84), mV, 0.03, self.body)
+            box((0, 0.02, 1.79), (0.6, 0.36, 0.08), mV, 0.03, self.body)
+        if D.get("bande"):  # bande horizontale sur le t-shirt
+            box((0, 0, 1.42), (0.71, 0.37, 0.1), mat(n + "bande", D["bande"], 0.6), 0.01, self.body)
+        if D.get("poches"):
+            for x in (-0.17, 0.17):
+                box((x, -0.165, 0.82), (0.14, 0.01, 0.12), mat(n + "poche", D["poches"], 0.8), 0, self.body)
         if f.get("logo"):
             box((0, -0.185, 1.45), (0.22, 0.01, 0.22), mat(n + "logo", f["logo"], 0.5), 0, self.body)
-        self.armL = empty((-0.47, 0, 1.7), self.body); box((-0.47, 0, 1.35), (0.24, 0.3, 0.74), mS, 0.03, self.armL)
+        mA = mat(n + "veste", D["veste"], 0.75) if D.get("veste") else mS
+        self.armL = empty((-0.47, 0, 1.7), self.body); box((-0.47, 0, 1.35), (0.24, 0.3, 0.74), mA, 0.03, self.armL)
         box((-0.47, 0, 0.95), (0.22, 0.26, 0.14), mK, 0.03, self.armL)
-        self.armR = empty((0.47, 0, 1.7), self.body); box((0.47, 0, 1.35), (0.24, 0.3, 0.74), mS, 0.03, self.armR)
+        self.armR = empty((0.47, 0, 1.7), self.body); box((0.47, 0, 1.35), (0.24, 0.3, 0.74), mA, 0.03, self.armR)
         box((0.47, 0, 0.95), (0.22, 0.26, 0.14), mK, 0.03, self.armR)
         self.head = empty((0, 0, 1.78), self.body, "head")
         hd = cyl((0, 0, 2.06), 0.32, 0.52, mK, self.head, v=32)
@@ -142,7 +160,9 @@ class Perso:
         h, n = self.head, self.f["id"]
         col = a.get("couleur", (30, 30, 35)); m = mat(n + a["type"], col, 0.5)
         if a["type"] == "casquette":
-            box((0, 0, 2.38), (0.68, 0.66, 0.14), m, 0.04, h); return box((0, -0.38, 2.32), (0.6, 0.3, 0.04), m, 0.01, h)
+            box((0, 0, 2.38), (0.68, 0.66, 0.14), m, 0.04, h)
+            if a.get("logo"): box((0, -0.335, 2.38), (0.16, 0.01, 0.09), mat(n + "clogo", a["logo"], 0.5), 0, h)
+            return box((0, -0.38, 2.32), (0.6, 0.3, 0.04), m, 0.01, h)
         if a["type"] == "lunettes":
             for x in (-0.11, 0.11):
                 box((x, -0.33, 2.1), (0.17, 0.02, 0.14), mat("verre", (200, 230, 255), 0.1), 0, h)
