@@ -1,0 +1,38 @@
+{
+ "id": "sam",
+ "nom": "Sam",
+ "role": "héros principal, le fonceur souriant, rival et meilleur ami de Léo (couleur orange)",
+ "heros": true,
+ "haut": [
+  245,
+  130,
+  30
+ ],
+ "bas": [
+  40,
+  60,
+  110
+ ],
+ "cheveux": [
+  25,
+  20,
+  20
+ ],
+ "peau": [
+  200,
+  150,
+  110
+ ],
+ "coiffure": "pique",
+ "accessoires": [
+  {
+   "type": "casquette",
+   "couleur": [
+    245,
+    130,
+    30
+   ]
+  }
+ ],
+ "voix": "a_definir"
+}

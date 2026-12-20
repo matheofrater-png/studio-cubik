@@ -28,3 +28,7 @@ Les fichiers `scenarios/test_*.json` ne lancent rien.
 5. Chaîne obligatoire avant d'écrire (règle permanente de Matheo) : veille tendances → espion concurrents → détecteur (note TAM 1-3,
    garder TAM 3) → leçons du dernier bilan stats → checklist virale (`GUIDE_VIRAL.md`). Résumer chaque étape dans `chaine`.
 6. Légende : curiosité + 2-3 mots recherchés ; 5 hashtags max, de niche, jamais #fyp #pourtoi #viral. Label « contenu généré par IA ».
+
+## Personnages (décision du 20/12)
+Héros principaux : Léo (gris, prudent, malchanceux) et Sam (orange, fonceur, souriant), présents dans chaque histoire,
+contraste visible dès la 1re image. Secondaires récurrents : Nox, Lila, Bobby, Mme Grimm. Thèmes : issus de la veille tendances.

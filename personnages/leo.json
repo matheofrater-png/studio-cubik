@@ -1,0 +1,29 @@
+{
+ "id": "leo",
+ "nom": "Léo",
+ "role": "héros principal, le prudent qui doute, souvent malchanceux (couleur grise)",
+ "heros": true,
+ "haut": [
+  130,
+  135,
+  145
+ ],
+ "bas": [
+  50,
+  55,
+  70
+ ],
+ "cheveux": [
+  70,
+  50,
+  35
+ ],
+ "peau": [
+  240,
+  200,
+  160
+ ],
+ "coiffure": "court",
+ "accessoires": [],
+ "voix": "a_definir"
+}
