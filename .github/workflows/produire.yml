@@ -1,0 +1,62 @@
+name: Produire une vidéo
+# Se lance quand un scénario est ajouté/modifié dans scenarios/, ou à la main (Actions > Run workflow).
+on:
+  push:
+    branches: [main]
+    paths: ["scenarios/*.json"]
+  workflow_dispatch:
+    inputs:
+      scenario: {description: "Chemin du scénario (ex. scenarios/2026-12-21_xxx.json)", required: true}
+permissions: {contents: write}
+concurrency: {group: production, cancel-in-progress: false}
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: {scenarios: "${{ steps.l.outputs.s }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: l
+        run: |
+          if [ -n "${{ github.event.inputs.scenario }}" ]; then F="${{ github.event.inputs.scenario }}";
+          else F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'scenarios/*.json' | grep -v '/test_' || true); fi
+          echo "s=$(printf '%s\n' $F | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
+  video:
+    needs: liste
+    if: needs.liste.outputs.scenarios != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: {fail-fast: false, max-parallel: 1, matrix: {scenario: "${{ fromJson(needs.liste.outputs.scenarios) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libsm6 libxi6 libxkbcommon0 >/dev/null
+      - run: pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: rendus/cache_voix, key: "voix-${{ hashFiles(matrix.scenario) }}", restore-keys: "voix-"}
+      - name: Produire
+        id: p
+        env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          ID=$(jq -r .id "${{ matrix.scenario }}"); echo "id=$ID" >> "$GITHUB_OUTPUT"
+          T0=$(date +%s); ./produire.sh "${{ matrix.scenario }}" 2>&1 | grep -v "Saved:\|^Fra" | tail -20
+          echo "minutes=$(( ($(date +%s)-T0)/60 ))" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ steps.p.outputs.id }}
+          retention-days: 30
+          path: |
+            rendus/${{ steps.p.outputs.id }}/*.mp4
+            rendus/${{ steps.p.outputs.id }}/*.json
+            rendus/${{ steps.p.outputs.id }}/frame0.jpg
+      - name: Enregistrer l'état
+        if: always()
+        run: |
+          ID="${{ steps.p.outputs.id }}"; Q="rendus/$ID/qc.json"
+          jq -n --arg id "$ID" --arg st "${{ job.status }}" --arg run "${{ github.run_id }}" --arg min "${{ steps.p.outputs.minutes }}" \
+            --argjson qc "$( [ -f $Q ] && cat $Q || echo null )" \
+            '{id:$id, statut:(if $st=="success" then "a_valider" else "erreur" end), run:$run, minutes_rendu:($min|tonumber? // null), qc:$qc, date:(now|todate)}' > "etat/$ID.json"
+          git config user.name "studio-bot"; git config user.email "studio-bot@users.noreply.github.com"
+          git add etat/ && git commit -qm "état : $ID" && git pull -q --rebase && git push -q || true

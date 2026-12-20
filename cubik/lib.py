@@ -113,13 +113,13 @@ class Perso:
         for x in (-0.11, 0.11):
             e = sphere((x, -0.29, 2.1), 0.05, mE, self.head, 12); e.scale = (0.8, 0.5, 1.45); self.eyes.append(e)
             sphere((x + 0.014, -0.315, 2.125), 0.013, mat("eyeh", (255, 255, 255), 0.2, 2.0), self.head, 8)
-        self.brows = [box((x, -0.3, 2.21), (0.11, 0.02, 0.025), mH, 0, self.head) for x in (-0.11, 0.11)]
+        self.brows = [box((x, -0.325, 2.21), (0.11, 0.02, 0.025), mH, 0, self.head) for x in (-0.11, 0.11)]
         mM = mat("mouth", (40, 20, 25), 0.5)
-        self.mouth = box((0, -0.305, 1.95), (0.09, 0.02, 0.035), mM, 0, self.head)
+        self.mouth = box((0, -0.33, 1.95), (0.09, 0.02, 0.035), mM, 0, self.head)
         self.corners = []
         for k, x in enumerate((-0.045, 0.045)):
-            e = empty((x, -0.305, 1.95), self.head)
-            box((x + (-0.04 if k == 0 else 0.04), -0.305, 1.95), (0.08, 0.02, 0.03), mM, 0, e); self.corners.append(e)
+            e = empty((x, -0.33, 1.95), self.head)
+            box((x + (-0.04 if k == 0 else 0.04), -0.33, 1.95), (0.08, 0.02, 0.03), mM, 0, e); self.corners.append(e)
         self.acc = [self._accessoire(a) for a in f.get("accessoires", [])]
         self.root.scale = (t, t, t)
 
