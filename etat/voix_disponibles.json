@@ -1,0 +1,312 @@
+[
+  {
+    "id": "UBXZKOKbt62aLQHhc1Jm",
+    "nom": "François Louis - Deep, Warm and Poised",
+    "cat": "professional",
+    "labels": {
+      "language": "fr",
+      "descriptive": "wise",
+      "age": "middle_aged",
+      "use_case": "narrative_story",
+      "gender": "male",
+      "accent": "standard"
+    }
+  },
+  {
+    "id": "aQROLel5sQbj1vuIVi6B",
+    "nom": "Nicolas - Narrator",
+    "cat": "professional",
+    "labels": {
+      "descriptive": "professional",
+      "accent": "parisian",
+      "use_case": "narrative_story",
+      "age": "middle_aged",
+      "gender": "male",
+      "language": "fr"
+    }
+  },
+  {
+    "id": "a5n9pJUnAhX4fn7lx3uo",
+    "nom": "Martin Dupont - Deep, Warm and Aged",
+    "cat": "professional",
+    "labels": {
+      "accent": "standard",
+      "language": "fr",
+      "use_case": "narrative_story",
+      "age": "middle_aged",
+      "gender": "male",
+      "descriptive": "confident"
+    }
+  },
+  {
+    "id": "hpp4J3VqNfWAUOO0d1Us",
+    "nom": "Bella - Professional, Bright, Warm",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "informative_educational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "professional",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "CwhRBWXzGAHq8TQ4Fs17",
+    "nom": "Roger - Laid-Back, Casual, Resonant",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "classy",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "EXAVITQu4vr4xnSDxMaL",
+    "nom": "Sarah - Mature, Reassuring, Confident",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "entertainment_tv",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "professional",
+      "age": "young"
+    }
+  },
+  {
+    "id": "FGY2WhTYpPnrIDTdsKH5",
+    "nom": "Laura - Enthusiast, Quirky Attitude",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "social_media",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "sassy",
+      "age": "young"
+    }
+  },
+  {
+    "id": "IKne3meq5aSn9XLyUdCD",
+    "nom": "Charlie - Deep, Confident, Energetic",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "australian",
+      "descriptive": "hyped",
+      "age": "young"
+    }
+  },
+  {
+    "id": "JBFqnCBsd6RMkjVDRZzb",
+    "nom": "George - Warm, Captivating Storyteller",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "narrative_story",
+      "language": "en",
+      "accent": "british",
+      "descriptive": "mature",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "N2lVS1w4EtoT3dr4eOWO",
+    "nom": "Callum - Husky Trickster",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "characters_animation",
+      "language": "en",
+      "accent": "american",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "SAz9YHcvj6GT2YYXdXww",
+    "nom": "River - Relaxed, Neutral, Informative",
+    "cat": "premade",
+    "labels": {
+      "gender": "neutral",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "calm",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "SOYHLrjzK2X1ezoPC6cr",
+    "nom": "Harry - Fierce Warrior",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "characters_animation",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "rough",
+      "age": "young"
+    }
+  },
+  {
+    "id": "TX3LPaxmHKxFdv7VOQHJ",
+    "nom": "Liam - Energetic, Social Media Creator",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "social_media",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "confident",
+      "age": "young"
+    }
+  },
+  {
+    "id": "Xb7hH8MSUJpSbSDYk0k2",
+    "nom": "Alice - Clear, Engaging Educator",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "informative_educational",
+      "language": "en",
+      "accent": "british",
+      "descriptive": "professional",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "XrExE9yKIg1WjnnlVkGX",
+    "nom": "Matilda - Knowledgable, Professional",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "informative_educational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "upbeat",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "bIHbv24MWmeRgasZH58o",
+    "nom": "Will - Relaxed Optimist",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "chill",
+      "age": "young"
+    }
+  },
+  {
+    "id": "cgSgspJ2msm6clMCkdW9",
+    "nom": "Jessica - Playful, Bright, Warm",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "cute",
+      "age": "young"
+    }
+  },
+  {
+    "id": "cjVigY5qzO86Huf0OWal",
+    "nom": "Eric - Smooth, Trustworthy",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "classy",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "iP95p4xoKVk53GoZ742B",
+    "nom": "Chris - Charming, Down-to-Earth",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "conversational",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "casual",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "nPczCjzI2devNBz1zQrb",
+    "nom": "Brian - Deep, Resonant and Comforting",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "social_media",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "classy",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "onwK4e9ZLuTAKqWW03F9",
+    "nom": "Daniel - Steady Broadcaster",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "informative_educational",
+      "language": "en",
+      "accent": "british",
+      "descriptive": "formal",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "pFZP5JQG7iQjIQuC4Bku",
+    "nom": "Lily - Velvety Actress",
+    "cat": "premade",
+    "labels": {
+      "gender": "female",
+      "use_case": "informative_educational",
+      "language": "en",
+      "accent": "british",
+      "descriptive": "confident",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "pNInz6obpgDQGcFmaJgB",
+    "nom": "Adam - Dominant, Firm",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "social_media",
+      "language": "en",
+      "accent": "american",
+      "age": "middle_aged"
+    }
+  },
+  {
+    "id": "pqHfZKP75CvOlQylNhV4",
+    "nom": "Bill - Wise, Mature, Balanced",
+    "cat": "premade",
+    "labels": {
+      "gender": "male",
+      "use_case": "advertisement",
+      "language": "en",
+      "accent": "american",
+      "descriptive": "crisp",
+      "age": "old"
+    }
+  }
+]
