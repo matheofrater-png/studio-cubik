@@ -37,7 +37,7 @@ jobs:
         with: {path: rendus/cache_voix, key: "voix-${{ hashFiles(matrix.scenario) }}", restore-keys: "voix-"}
       - name: Produire
         id: p
-        env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}", PAS: "2", W: "540", SPP: "8"}
         run: |
           ID=$(jq -r .id "${{ matrix.scenario }}"); echo "id=$ID" >> "$GITHUB_OUTPUT"
           T0=$(date +%s); ./produire.sh "${{ matrix.scenario }}" 2>&1 | grep -v "Saved:\|^Fra" | tail -20
