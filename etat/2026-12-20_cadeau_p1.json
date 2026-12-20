@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20_cadeau_p1",
+  "statut": "a_valider",
+  "run": "50630718080",
+  "minutes_rendu": 58,
+  "qc": {
+    "ok": true,
+    "duree": 25.5,
+    "volume_moyen_db": -18.8,
+    "luminosite_frame0": 166,
+    "problemes": []
+  },
+  "date": "2026-12-20T14:22:29Z"
+}
