@@ -16,6 +16,7 @@ Priorité : système performant, fiable, automatisé, consommation minimale, min
 1 000 abonnés YouTube et 10 000 abonnés TikTok d'ici début janvier 2027. Le produit passe après.
 
 ## Fichiers spécialisés
+- Dossier partagé : `NOUVEAU_histoires_animees/` (vidéos, visuels, planches, voix : tout ce qui est nouveau) ; `ARCHIVES_ancien_concept/` (ancien concept 20 ans après, rien supprimé).
 - Audit du 20/12 : `audit/2026-12-20/AUDIT.md` ; sauvegarde des configs : `audit/2026-12-20/sauvegarde_configs/`.
 
 ## Nouveau concept validé (20/12)
